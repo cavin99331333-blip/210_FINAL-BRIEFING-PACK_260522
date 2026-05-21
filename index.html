@@ -1,0 +1,750 @@
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"/><title>210정형외과 심층분석 — 윤지현 대표님 전달용 FINAL BRIEFING PACK</title><style>
+/* cspell:disable-file */
+/* webkit printing magic: print all background colors */
+html {
+	-webkit-print-color-adjust: exact;
+}
+* {
+	box-sizing: border-box;
+	-webkit-print-color-adjust: exact;
+}
+
+html,
+body {
+	margin: 0;
+	padding: 0;
+}
+@media only screen {
+	body {
+		margin: 2em auto;
+		max-width: 900px;
+		color: rgb(55, 53, 47);
+	}
+}
+
+body {
+	line-height: 1.5;
+	white-space: pre-wrap;
+}
+
+a,
+a.visited {
+	color: inherit;
+	text-decoration: underline;
+}
+
+.pdf-relative-link-path {
+	font-size: 80%;
+	color: #444;
+}
+
+h1,
+h2,
+h3 {
+	letter-spacing: -0.01em;
+	line-height: 1.2;
+	font-weight: 600;
+	margin-bottom: 0;
+}
+
+/* Override strong tags inside headings to maintain consistent weight */
+h1 strong,
+h2 strong,
+h3 strong {
+	font-weight: 600;
+}
+
+.page-title {
+	font-size: 2.5rem;
+	font-weight: 700;
+	margin-top: 0;
+	margin-bottom: 0.75em;
+}
+
+h1 {
+	font-size: 1.875rem;
+	margin-top: 1.875rem;
+}
+
+h2 {
+	font-size: 1.5rem;
+	margin-top: 1.5rem;
+}
+
+h3 {
+	font-size: 1.25rem;
+	margin-top: 1.25rem;
+}
+
+.source {
+	border: 1px solid #ddd;
+	border-radius: 3px;
+	padding: 1.5em;
+	word-break: break-all;
+}
+
+.callout {
+	border-radius: 10px;
+	padding: 1rem;
+}
+
+figure {
+	margin: 1.25em 0;
+	page-break-inside: avoid;
+}
+
+figcaption {
+	opacity: 0.5;
+	font-size: 85%;
+	margin-top: 0.5em;
+}
+
+mark {
+	background-color: transparent;
+}
+
+.indented {
+	padding-left: 1.5em;
+}
+
+hr {
+	background: transparent;
+	display: block;
+	width: 100%;
+	height: 1px;
+	visibility: visible;
+	border: none;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.09);
+}
+
+img {
+	max-width: 100%;
+}
+
+@media only print {
+	img {
+		max-height: 100vh;
+		object-fit: contain;
+	}
+
+	table.collection-content {
+		width: 100%;
+		table-layout: fixed;
+	}
+
+	table.collection-content th,
+	table.collection-content td {
+		overflow-wrap: anywhere;
+	}
+
+	table.collection-content td > .user,
+	table.collection-content td > time {
+		white-space: pre-wrap;
+	}
+}
+
+@page {
+	margin: 1in;
+}
+
+.collection-content-wrapper {
+	overflow-x: auto;
+}
+
+@media only print {
+	.collection-content-wrapper {
+		overflow-x: visible;
+	}
+}
+
+.collection-content {
+	font-size: 0.875rem;
+}
+
+.collection-content td {
+	white-space: pre-wrap;
+	word-break: break-word;
+}
+
+.column-list {
+	display: flex;
+	gap: 46px;
+}
+
+.column {
+	min-width: 0;
+	overflow: hidden;
+}
+
+.column > *:first-child {
+	margin-top: 0;
+}
+
+.table_of_contents-item {
+	display: block;
+	font-size: 0.875rem;
+	line-height: 1.3;
+	padding: 0.125rem;
+}
+
+.table_of_contents-indent-1 {
+	margin-left: 1.5rem;
+}
+
+.table_of_contents-indent-2 {
+	margin-left: 3rem;
+}
+
+.table_of_contents-indent-3 {
+	margin-left: 4.5rem;
+}
+
+.table_of_contents-link {
+	text-decoration: none;
+	opacity: 0.7;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.18);
+}
+
+table,
+th,
+td {
+	border: 1px solid rgba(55, 53, 47, 0.09);
+}
+
+table {
+	border-collapse: collapse;
+	border-left: none;
+	border-right: none;
+}
+
+th,
+td {
+	font-weight: normal;
+	padding: 0.25em 0.5em;
+	line-height: 1.5;
+	min-height: 1.5em;
+	text-align: left;
+}
+
+th {
+	color: rgba(55, 53, 47, 0.6);
+}
+
+ol,
+ul {
+	margin: 0;
+	margin-block-start: 0.6em;
+	margin-block-end: 0.6em;
+}
+
+li > ol:first-child,
+li > ul:first-child {
+	margin-block-start: 0.6em;
+}
+
+ul > li {
+	list-style: disc;
+}
+
+ul.to-do-list {
+	padding-inline-start: 0;
+}
+
+ul.to-do-list > li {
+	list-style: none;
+}
+
+.to-do-children-checked {
+	text-decoration: line-through;
+	opacity: 0.375;
+}
+
+ul.toggle > li {
+	list-style: none;
+}
+
+ul {
+	padding-inline-start: 1.7em;
+}
+
+ul > li {
+	padding-left: 0.1em;
+}
+
+ol {
+	padding-inline-start: 1.6em;
+}
+
+ol.numbered-list.numbered-list-digits-2 {
+	padding-inline-start: 2em;
+}
+
+ol.numbered-list.numbered-list-digits-3plus {
+	padding-inline-start: 2.4em;
+}
+
+ol > li {
+	padding-left: 0.2em;
+}
+
+.mono ol {
+	padding-inline-start: 2em;
+}
+
+.mono ol > li {
+	text-indent: -0.4em;
+}
+
+.toggle {
+	padding-inline-start: 0em;
+	list-style-type: none;
+}
+
+/* Indent toggle children */
+.toggle > li > details {
+	padding-left: 1.7em;
+}
+
+.toggle > li > details > summary {
+	margin-left: -1.1em;
+}
+
+.selected-value {
+	display: inline-block;
+	padding: 0 0.5em;
+	background: rgba(206, 205, 202, 0.5);
+	border-radius: 3px;
+	margin-right: 0.5em;
+	margin-top: 0.3em;
+	margin-bottom: 0.3em;
+	white-space: nowrap;
+}
+
+.collection-title {
+	display: inline-block;
+	margin-right: 1em;
+}
+
+.page-description {
+	margin-bottom: 2em;
+}
+
+.simple-table {
+	margin-top: 1em;
+	font-size: 0.875rem;
+	empty-cells: show;
+}
+.simple-table td {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table th {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table-header-color {
+	background: rgb(247, 246, 243);
+	color: black;
+}
+.simple-table-header {
+	font-weight: 500;
+}
+
+time {
+	opacity: 0.5;
+}
+
+.icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	max-width: 1.2em;
+	max-height: 1.2em;
+	text-decoration: none;
+	vertical-align: text-bottom;
+	margin-right: 0.5em;
+}
+
+img.icon {
+	border-radius: 3px;
+}
+
+.callout img.notion-static-icon {
+	width: 1em;
+	height: 1em;
+}
+
+.callout p {
+	margin: 0;
+}
+
+.callout h1,
+.callout h2,
+.callout h3 {
+	margin: 0 0 0.6rem;
+}
+
+.user-icon {
+	width: 1.5em;
+	height: 1.5em;
+	border-radius: 100%;
+	margin-right: 0.5rem;
+}
+
+.user-icon-inner {
+	font-size: 0.8em;
+}
+
+.text-icon {
+	border: 1px solid #000;
+	text-align: center;
+}
+
+.page-cover-image {
+	display: block;
+	object-fit: cover;
+	width: 100%;
+	max-height: 30vh;
+}
+
+.page-header-icon {
+	font-size: 3rem;
+	margin-bottom: 1rem;
+}
+
+.page-header-icon-with-cover {
+	margin-top: -0.72em;
+	margin-left: 0.07em;
+}
+
+.page-header-icon img {
+	border-radius: 3px;
+}
+
+.link-to-page {
+	margin: 1em 0;
+	padding: 0;
+	border: none;
+	font-weight: 500;
+}
+
+p > .user {
+	opacity: 0.5;
+}
+
+td > .user,
+td > time {
+	white-space: nowrap;
+}
+
+input[type="checkbox"] {
+	transform: scale(1.5);
+	margin-right: 0.6em;
+	vertical-align: middle;
+}
+
+p {
+	margin-top: 0.5em;
+	margin-bottom: 0.5em;
+}
+
+.image {
+	border: none;
+	margin: 1.5em 0;
+	padding: 0;
+	border-radius: 0;
+	text-align: center;
+}
+
+.code,
+code {
+	background: rgba(135, 131, 120, 0.15);
+	border-radius: 3px;
+	padding: 0.2em 0.4em;
+	border-radius: 3px;
+	font-size: 85%;
+	tab-size: 2;
+}
+
+code {
+	color: #eb5757;
+}
+
+.code {
+	padding: 1.5em 1em;
+}
+
+.code-wrap {
+	white-space: pre-wrap;
+	word-break: break-all;
+}
+
+.code > code {
+	background: none;
+	padding: 0;
+	font-size: 100%;
+	color: inherit;
+}
+
+blockquote {
+	font-size: 1em;
+	margin: 1em 0;
+	padding-left: 1em;
+	border-left: 3px solid rgb(55, 53, 47);
+}
+
+blockquote.quote-large {
+	font-size: 1.25em;
+}
+
+.bookmark {
+	text-decoration: none;
+	max-height: 8em;
+	padding: 0;
+	display: flex;
+	width: 100%;
+	align-items: stretch;
+}
+
+.bookmark-title {
+	font-size: 0.85em;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	height: 1.75em;
+	white-space: nowrap;
+}
+
+.bookmark-text {
+	display: flex;
+	flex-direction: column;
+}
+
+.bookmark-info {
+	flex: 4 1 180px;
+	padding: 12px 14px 14px;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+
+.bookmark-image {
+	width: 33%;
+	flex: 1 1 180px;
+	display: block;
+	position: relative;
+	object-fit: cover;
+	border-radius: 1px;
+}
+
+.bookmark-description {
+	color: rgba(55, 53, 47, 0.6);
+	font-size: 0.75em;
+	overflow: hidden;
+	max-height: 4.5em;
+	word-break: break-word;
+}
+
+.bookmark-href {
+	font-size: 0.75em;
+	margin-top: 0.25em;
+}
+
+.sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol"; }
+.code { font-family: "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace; }
+.serif { font-family: Lyon-Text, Georgia, ui-serif, serif; }
+.mono { font-family: iawriter-mono, Nitti, Menlo, Courier, monospace; }
+.pdf .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK JP'; }
+.pdf:lang(zh-CN) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK SC'; }
+.pdf:lang(zh-TW) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK TC'; }
+.pdf:lang(ko-KR) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK KR'; }
+.pdf .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.pdf .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK JP'; }
+.pdf:lang(zh-CN) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK SC'; }
+.pdf:lang(zh-TW) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK TC'; }
+.pdf:lang(ko-KR) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK KR'; }
+.pdf .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.highlight-default {
+	color: rgba(44, 44, 43, 1);
+}
+.highlight-gray {
+	color: rgba(125, 122, 117, 1);
+	fill: rgba(125, 122, 117, 1);
+}
+.highlight-brown {
+	color: rgba(159, 118, 90, 1);
+	fill: rgba(159, 118, 90, 1);
+}
+.highlight-orange {
+	color: rgba(210, 123, 45, 1);
+	fill: rgba(210, 123, 45, 1);
+}
+.highlight-yellow {
+	color: rgba(203, 148, 52, 1);
+	fill: rgba(203, 148, 52, 1);
+}
+.highlight-teal {
+	color: rgba(80, 148, 110, 1);
+	fill: rgba(80, 148, 110, 1);
+}
+.highlight-blue {
+	color: rgba(56, 125, 201, 1);
+	fill: rgba(56, 125, 201, 1);
+}
+.highlight-purple {
+	color: rgba(154, 107, 180, 1);
+	fill: rgba(154, 107, 180, 1);
+}
+.highlight-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.highlight-red {
+	color: rgba(207, 81, 72, 1);
+	fill: rgba(207, 81, 72, 1);
+}
+.highlight-default_background {
+	color: rgba(44, 44, 43, 1);
+}
+.highlight-gray_background {
+	background: rgba(42, 28, 0, 0.07);
+}
+.highlight-brown_background {
+	background: rgba(139, 46, 0, 0.086);
+}
+.highlight-orange_background {
+	background: rgba(224, 101, 1, 0.129);
+}
+.highlight-yellow_background {
+	background: rgba(211, 168, 0, 0.137);
+}
+.highlight-teal_background {
+	background: rgba(0, 100, 45, 0.09);
+}
+.highlight-blue_background {
+	background: rgba(0, 124, 215, 0.094);
+}
+.highlight-purple_background {
+	background: rgba(102, 0, 178, 0.078);
+}
+.highlight-pink_background {
+	background: rgba(197, 0, 93, 0.086);
+}
+.highlight-red_background {
+	background: rgba(223, 22, 0, 0.094);
+}
+.block-color-default {
+	color: inherit;
+	fill: inherit;
+}
+.block-color-gray {
+	color: rgba(125, 122, 117, 1);
+	fill: rgba(125, 122, 117, 1);
+}
+.block-color-brown {
+	color: rgba(159, 118, 90, 1);
+	fill: rgba(159, 118, 90, 1);
+}
+.block-color-orange {
+	color: rgba(210, 123, 45, 1);
+	fill: rgba(210, 123, 45, 1);
+}
+.block-color-yellow {
+	color: rgba(203, 148, 52, 1);
+	fill: rgba(203, 148, 52, 1);
+}
+.block-color-teal {
+	color: rgba(80, 148, 110, 1);
+	fill: rgba(80, 148, 110, 1);
+}
+.block-color-blue {
+	color: rgba(56, 125, 201, 1);
+	fill: rgba(56, 125, 201, 1);
+}
+.block-color-purple {
+	color: rgba(154, 107, 180, 1);
+	fill: rgba(154, 107, 180, 1);
+}
+.block-color-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.block-color-red {
+	color: rgba(207, 81, 72, 1);
+	fill: rgba(207, 81, 72, 1);
+}
+.block-color-default_background {
+	color: inherit;
+	fill: inherit;
+}
+.block-color-gray_background {
+	background: rgba(240, 239, 237, 1);
+}
+.block-color-brown_background {
+	background: rgba(245, 237, 233, 1);
+}
+.block-color-orange_background {
+	background: rgba(251, 235, 222, 1);
+}
+.block-color-yellow_background {
+	background: rgba(249, 243, 220, 1);
+}
+.block-color-teal_background {
+	background: rgba(232, 241, 236, 1);
+}
+.block-color-blue_background {
+	background: rgba(229, 242, 252, 1);
+}
+.block-color-purple_background {
+	background: rgba(243, 235, 249, 1);
+}
+.block-color-pink_background {
+	background: rgba(250, 233, 241, 1);
+}
+.block-color-red_background {
+	background: rgba(252, 233, 231, 1);
+}
+.select-value-color-default { background-color: rgba(42, 28, 0, 0.07); }
+.select-value-color-gray { background-color: rgba(28, 19, 1, 0.11); }
+.select-value-color-brown { background-color: rgba(127, 51, 0, 0.156); }
+.select-value-color-orange { background-color: rgba(196, 88, 0, 0.203); }
+.select-value-color-yellow { background-color: rgba(209, 156, 0, 0.282); }
+.select-value-color-green { background-color: rgba(0, 96, 38, 0.156); }
+.select-value-color-blue { background-color: rgba(0, 118, 217, 0.203); }
+.select-value-color-purple { background-color: rgba(92, 0, 163, 0.141); }
+.select-value-color-pink { background-color: rgba(183, 0, 78, 0.152); }
+.select-value-color-red { background-color: rgba(206, 24, 0, 0.164); }
+
+.checkbox {
+	display: inline-flex;
+	vertical-align: text-bottom;
+	width: 16;
+	height: 16;
+	background-size: 16px;
+	margin-left: 2px;
+	margin-right: 5px;
+}
+
+.checkbox-on {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20width%3D%2216%22%20height%3D%2216%22%20fill%3D%22%2358A9D7%22%2F%3E%0A%3Cpath%20d%3D%22M6.71429%2012.2852L14%204.9995L12.7143%203.71436L6.71429%209.71378L3.28571%206.2831L2%207.57092L6.71429%2012.2852Z%22%20fill%3D%22white%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+
+.checkbox-off {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20x%3D%220.75%22%20y%3D%220.75%22%20width%3D%2214.5%22%20height%3D%2214.5%22%20fill%3D%22white%22%20stroke%3D%22%2336352F%22%20stroke-width%3D%221.5%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+	
+</style></head><body><article id="36760659-f941-8026-9a12-c9484d3c38a0" class="page sans"><header><h1 class="page-title" dir="auto">210정형외과 심층분석 — 윤지현 대표님 전달용 FINAL BRIEFING PACK</h1><p class="page-description" dir="auto"></p></header><div class="page-body"><div style="display:contents" dir="auto"><hr id="36760659-f941-8073-8ddb-c2e5fc61ce39"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-8070-9f26-d84d5d62bc5d" class="">[PART 1] 5분요약 Quick Summary + Executive Snapshot</h2></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8077-8a05-c153482d9367"/></div><div style="display:contents" dir="auto"><h1 id="36760659-f941-8075-9fab-c5a1a8b2a6cb" class="">0. 5분 QUICK SUMMARY</h1></div><div style="display:contents" dir="auto"><h3 id="36760659-f941-80c6-a19c-d1ba61ed848e" class="">(시간 없으면 이 페이지만 먼저 확인하세요)</h3></div><div style="display:contents" dir="ltr"><table id="36760659-f941-8033-a9be-d08f6cc0cbe3" class="simple-table"><thead class="simple-table-header"><div style="display:contents" dir="ltr"><tr id="36760659-f941-8061-809f-e8596e6bef9d"><th id="l}@T" class="simple-table-header-color simple-table-header" style="width:177.18055725097656px">항목</th><th id="z\zu" class="simple-table-header-color simple-table-header" style="width:520.982666015625px">핵심 분석</th></tr></div></thead><tbody><div style="display:contents" dir="ltr"><tr id="36760659-f941-80a9-8b04-d8f605949d13"><td id="l}@T" class="" style="width:177.18055725097656px"><strong>병원 포지션</strong></td><td id="z\zu" class="" style="width:520.982666015625px"><strong>수술 + 정밀진단 + 움직임철학 + 콘텐츠 브랜딩</strong> 결합형 정형외과</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-8097-9d10-f2aa0a5aaa0c"><td id="l}@T" class="" style="width:177.18055725097656px"><strong>대표원장 특징</strong></td><td id="z\zu" class="" style="width:520.982666015625px">일반 정형외과 원장과 다름. <strong>Sports Medicine(스포츠의학·운동손상 치료)</strong> + <strong>Movement Philosophy(움직임 치료철학)</strong> 강함</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-800c-ab31-cf989b3aa1c9"><td id="l}@T" class="" style="width:177.18055725097656px"><strong>환자경험 수준</strong></td><td id="z\zu" class="" style="width:520.982666015625px">리뷰 분석상 <strong>매우 우수</strong>. 원장 만족도뿐 아니라 <strong>직원 불만도 낮은 편</strong></td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-802a-8b05-d411f32cc689"><td id="l}@T" class="" style="width:177.18055725097656px"><strong>디지털 역량</strong></td><td id="z\zu" class="" style="width:520.982666015625px"><strong>YT(유튜브) 3채널 / IG(인스타) 2채널 / 홈페이지 / 블로그 320+(게시글) <br/>/ Inpock 통합형 페이지 예약로 Funnel(유입구조)</strong></td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-80a3-a059-d09e8b8d5b73"><td id="l}@T" class="" style="width:177.18055725097656px"><strong>첨생 관련 현재 상태</strong></td><td id="z\zu" class="" style="width:520.982666015625px"><strong>줄기세포클리닉 / PRP / 카티스템 / 자가골수줄기세포 / 리제네텐 노출 확인</strong></td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-805d-9a03-f204b8aac752"><td id="l}@T" class="" style="width:177.18055725097656px"><strong>하지만 중요한 점</strong></td><td id="z\zu" class="" style="width:520.982666015625px">공개 콘텐츠상 <strong>첨생 Direct Messaging(직접 메시지)</strong> 는 강하지 않음</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-80d6-a5c1-fa22aaf26e91"><td id="l}@T" class="" style="width:177.18055725097656px"><strong>문의 Origin(시작배경)</strong></td><td id="z\zu" class="" style="width:520.982666015625px">문의자는 <strong>최준하 대표원장 아님 → 박상만 부장(전략/경영지원)</strong></td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-805a-8a80-d212408efae7"><td id="l}@T" class="" style="width:177.18055725097656px"><strong>1차 가설</strong></td><td id="z\zu" class="" style="width:520.982666015625px"><strong>생존형 니즈</strong> 보다 <strong>전략기획 차원의 미래 검토 / 성장축 탐색 가능성</strong></td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-80e1-a5f4-ee702baa9a93"><td id="l}@T" class="" style="width:177.18055725097656px"><strong>미팅 핵심 목표</strong></td><td id="z\zu" class="" style="width:520.982666015625px">첨생 설명 아님. <strong>“왜 문의했는가?” 파악이 최우선</strong></td></tr></div></tbody></table></div><div style="display:contents" dir="auto"><hr id="36760659-f941-805b-9773-e5c9aec0c53b"/></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80c1-8ae6-e9405eae2aaa"/></div><div style="display:contents" dir="auto"><h1 id="36760659-f941-8016-b145-ed3f305c8a79" class="">1. Executive Summary</h1></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-8025-901e-ea728684d515" class="">한 줄 정의</h2></div><div style="display:contents" dir="auto"><p id="36760659-f941-8001-ac3f-cac698691dfc" class="">210정형외과는.</p></div><div style="display:contents" dir="auto"><p id="36760659-f941-80bd-ad45-fc948d25065c" class=""><strong>&quot;MRI·영상진단 중심 정형외과 + 수술역량 + 움직임 기반 치료철학 + 강한 디지털 브랜딩&quot;</strong></p></div><div style="display:contents" dir="auto"><p id="36760659-f941-800f-ac8d-f9ecfc88d8da" class="">구조의 병원으로 판단됨.</p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8069-b5e0-eee0afb17165"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-8029-bc76-e42eebfdaede" class="">현재 병원 상태 요약</h2></div><div style="display:contents" dir="auto"><h3 id="36760659-f941-80ba-a5de-ec5708ccc99a" class="">🟢 Strength (확인 강점)</h3></div><div style="display:contents" dir="auto"><p id="36760659-f941-80fb-be60-ef721de03d76" class="">✔  환자풀 매우 강함</p></div><div style="display:contents" dir="auto"><p id="36760659-f941-80af-a881-d0b3d5358c65" class="">✔  리뷰 만족도 매우 높음</p></div><div style="display:contents" dir="auto"><p id="36760659-f941-8019-b4d2-d32d90c6dc16" class="">✔  콘텐츠 / 브랜딩 역량 매우 강함</p></div><div style="display:contents" dir="auto"><p id="36760659-f941-80bf-b2d4-dcbd2a9da431" class="">✔  협진 구조 보유</p></div><div style="display:contents" dir="auto"><p id="36760659-f941-803f-b3de-ff3a7bc684d8" class="">✔  MRI·영상 Capability (실제 수행역량) 강함</p></div><div style="display:contents" dir="auto"><p id="36760659-f941-80dc-ace9-f798d6507ad8" class="">✔  운동/움직임 철학 존재</p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8071-9286-d2b7766764bf"/></div><div style="display:contents" dir="auto"><h3 id="36760659-f941-80a4-9bb4-f56c6260dd0f" class="">🟡 Working Hypothesis (작업가설)</h3></div><div style="display:contents" dir="auto"><p id="36760659-f941-80b5-a193-e42a2725aa85" class="">현재 병원 상황. <strong>&quot;당장 매출을 위해 첨생이 절박한 병원&quot; </strong>가능성은 높아 보이지 않음. </p></div><div style="display:contents" dir="auto"><p id="36760659-f941-805f-bff1-c2d7e8be42b2" class="">오히려.  <strong>전략기획실 차원의 미래 성장축 / 신규 Capability 검토 </strong>가능성 존재.</p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-804b-b77c-ce31e8b239aa"/></div><div style="display:contents" dir="auto"><h3 id="36760659-f941-8076-8e2b-c3c0744e1a0a" class="">🔴 미팅에서 반드시 확인할 것</h3></div><div style="display:contents" dir="auto"><ol type="1" id="36760659-f941-80a9-b056-e5d18240d185" class="numbered-list" start="1"><li><strong>왜 문의했는가?</strong></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="36760659-f941-80ea-a335-c234b978ee86" class="numbered-list" start="2"><li><strong>누가 먼저 검토를 시작했는가?</strong></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="36760659-f941-80d8-8a9a-ebfd4e48ac2c" class="numbered-list" start="3"><li><strong>현재 줄기세포/재생치료 실제 운영 수준은?</strong></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="36760659-f941-805e-8735-d489e6bf6947" class="numbered-list" start="4"><li><strong>210정형외과의 향후 3~5년 성장전략은 무엇인가?</strong></li></ol></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8009-ae28-c71831366f59"/></div><div style="display:contents" dir="auto"><h1 id="36760659-f941-8025-980d-dcae9cccc6c4" class="">2. 병원 Snapshot (빠른 이해용)</h1></div><div style="display:contents" dir="ltr"><table id="36760659-f941-80bc-bb49-dd5e85d2cb56" class="simple-table"><thead class="simple-table-header"><div style="display:contents" dir="ltr"><tr id="36760659-f941-8016-921e-dab896c09fdc"><th id="\Mrx" class="simple-table-header-color simple-table-header" style="width:138.00000762939453px">항목</th><th id="_hq]" class="simple-table-header-color simple-table-header" style="width:381.00001525878906px">내용</th></tr></div></thead><tbody><div style="display:contents" dir="ltr"><tr id="36760659-f941-8090-9797-d013d3ccaa2c"><td id="\Mrx" class="" style="width:138.00000762939453px">병원명</td><td id="_hq]" class="" style="width:381.00001525878906px"><strong>210정형외과</strong></td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-80f7-adf8-d72818294beb"><td id="\Mrx" class="" style="width:138.00000762939453px">위치</td><td id="_hq]" class="" style="width:381.00001525878906px">서울 양천구 목동</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-802f-86cf-fe7cf7b7dd48"><td id="\Mrx" class="" style="width:138.00000762939453px">대표원장</td><td id="_hq]" class="" style="width:381.00001525878906px"><strong>최준하 대표원장</strong></td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-8085-bb03-e2d539236d4a"><td id="\Mrx" class="" style="width:138.00000762939453px">핵심치료축</td><td id="_hq]" class="" style="width:381.00001525878906px">어깨 / 스포츠손상 / 관절 / 발·발목 / 움직임 / 재활</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-80ac-8705-ef361ca5cf8d"><td id="\Mrx" class="" style="width:138.00000762939453px">특징</td><td id="_hq]" class="" style="width:381.00001525878906px"><strong>MRI·영상 + 수술 + 운동철학 + 콘텐츠</strong></td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-80c3-b81f-e987cda58055"><td id="\Mrx" class="" style="width:138.00000762939453px">공식채널</td><td id="_hq]" class="" style="width:381.00001525878906px">홈페이지 / 블로그 / YT 3 / IG 2 / Inpock / 예약</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-80b0-b8f4-e6e978433f87"><td id="\Mrx" class="" style="width:138.00000762939453px">협진구조</td><td id="_hq]" class="" style="width:381.00001525878906px">정형외과 + 마취통증 + 영상의학</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-80c5-968a-de395c3fce7d"><td id="\Mrx" class="" style="width:138.00000762939453px">재생치료 노출</td><td id="_hq]" class="" style="width:381.00001525878906px">PRP / 줄기세포 / 카티스템 / 리제네텐 / 테넥스</td></tr></div></tbody></table></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8027-b40f-d709f83ed419"/></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80b0-9a8b-c59e79ade611"/></div><div style="display:contents" dir="auto"><h1 id="36760659-f941-8015-ad8a-f6f2038fef11" class="">3. 의료진 구조 — 반드시 알아야 할 핵심만</h1></div><div style="display:contents" dir="ltr"><table id="36760659-f941-8085-9352-f70e514ec16b" class="simple-table"><thead class="simple-table-header"><div style="display:contents" dir="ltr"><tr id="36760659-f941-8004-82d9-f57b6e05d119"><th id="c?^g" class="simple-table-header-color simple-table-header">의료진</th><th id="]r=~" class="simple-table-header-color simple-table-header">핵심역할 (전체 약력 제외)</th><th id="sYic" class="simple-table-header-color simple-table-header">전략적 의미</th></tr></div></thead><tbody><div style="display:contents" dir="ltr"><tr id="36760659-f941-806d-a9bf-c44ce6244d47"><td id="c?^g" class=""><strong>최준하 대표원장</strong></td><td id="]r=~" class="">정형외과 / 스포츠 / 어깨 / 움직임</td><td id="sYic" class="">병원 철학 중심축</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-800a-b81b-e87b51d2a2ad"><td id="c?^g" class=""><strong>이민휘 원장</strong></td><td id="]r=~" class="">마취통증의학과</td><td id="sYic" class="">비수술 / 통증 / 중재치료 Capability</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-804c-9c31-deb6af20a612"><td id="c?^g" class=""><strong>전미란 원장</strong></td><td id="]r=~" class="">영상의학과</td><td id="sYic" class="">MRI·초음파·정밀진단 강화</td></tr></div></tbody></table></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80ae-a70a-efaaeebec1fd"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-805b-867d-cd5b6b5edb27" class="">왜 중요할까?</h2></div><div style="display:contents" dir="auto"><p id="36760659-f941-806b-a794-e9bf72647962" class="">210정형외과는 단순. <strong>&quot;정형외과 단독모델&quot; </strong>아님.</p></div><div style="display:contents" dir="auto"><h3 id="36760659-f941-80e8-bb4b-f70f0a5d213e" class=""><strong>정형외과 + 마취통증 + 영상의학</strong></h3></div><div style="display:contents" dir="auto"><p id="36760659-f941-8065-b1fe-ed0c65310389" class="">협진 Capability(수행역량) 보유.</p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80c0-ba37-e03b5e0acb1e"/></div><div style="display:contents" dir="auto"><p id="36760659-f941-8003-a249-c9bdcb3bc58f" class="">첨생 관점에서 보면. 이건 생각보다 중요한 포인트.</p></div><div style="display:contents" dir="auto"><p id="36760659-f941-802d-92e4-d2ab533da361" class="">왜냐하면. 첨단재생의료는 실제로.</p></div><div style="display:contents" dir="auto"><ul id="36760659-f941-8018-96c8-e2039ecde65b" class="bulleted-list"><li style="list-style-type:disc">적응증 선별</li></ul></div><div style="display:contents" dir="auto"><ul id="36760659-f941-80af-96a1-dbf99ff30317" class="bulleted-list"><li style="list-style-type:disc">정밀진단</li></ul></div><div style="display:contents" dir="auto"><ul id="36760659-f941-807d-96c5-e8e79413efeb" class="bulleted-list"><li style="list-style-type:disc">영상, 시술</li></ul></div><div style="display:contents" dir="auto"><ul id="36760659-f941-8043-a6e7-d82a67f2651c" class="bulleted-list"><li style="list-style-type:disc">Follow-up(경과관리)</li></ul></div><div style="display:contents" dir="auto"><p id="36760659-f941-8096-abc8-f8be3ae43492" class="">구조가 중요하기 때문.</p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-809d-b73d-cc5a2f6d06df"/></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80c7-b2db-e77a030842cd"/></div><div style="display:contents" dir="auto"><h1 id="36760659-f941-80bb-bc76-cbde4eeb757b" class="">4. 210정형외과의 실제 병원 DNA (핵심 정리)</h1></div><div style="display:contents" dir="auto"><p id="36760659-f941-800d-9171-c6a16b618427" class="">현재 확보자료 기준. 210정형외과 설명하는 핵심 키워드.</p></div><div style="display:contents" dir="ltr"><table id="36760659-f941-802e-8f40-efc60090a29e" class="simple-table"><thead class="simple-table-header"><div style="display:contents" dir="ltr"><tr id="36760659-f941-8000-b10d-cd8a1369b557"><th id="EyR^" class="simple-table-header-color simple-table-header" style="width:309.3194580078125px">영역</th><th id="bhQi" class="simple-table-header-color simple-table-header" style="width:88.9826431274414px">확인 정도</th><th id="\&gt;w}" class="simple-table-header-color simple-table-header" style="width:274.21876525878906px">설명</th></tr></div></thead><tbody><div style="display:contents" dir="ltr"><tr id="36760659-f941-8061-a821-ea99a4e67d18"><td id="EyR^" class="" style="width:309.3194580078125px"><strong>Sports Medicine (스포츠의학)</strong></td><td id="bhQi" class="" style="width:88.9826431274414px">매우 강함</td><td id="\&gt;w}" class="" style="width:274.21876525878906px">LG트윈스 필드닥터·스포츠의학 배경</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-804e-b24b-d930df759327"><td id="EyR^" class="" style="width:309.3194580078125px"><strong>Movement Medicine (움직임 기반 치료)</strong></td><td id="bhQi" class="" style="width:88.9826431274414px">매우 강함</td><td id="\&gt;w}" class="" style="width:274.21876525878906px">슬로우조깅 / 요가 / 필라테스 / 소마틱스</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-805b-ad53-fa32b68eb8f0"><td id="EyR^" class="" style="width:309.3194580078125px"><strong>Diagnosis-Heavy Model (정밀진단 중심 구조)</strong></td><td id="bhQi" class="" style="width:88.9826431274414px">강함</td><td id="\&gt;w}" class="" style="width:274.21876525878906px">MRI / 초음파 / 영상의학 협진</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-8012-9ba2-d8df95e712d4"><td id="EyR^" class="" style="width:309.3194580078125px"><strong>Surgical Capability (수술역량)</strong></td><td id="bhQi" class="" style="width:88.9826431274414px">강함</td><td id="\&gt;w}" class="" style="width:274.21876525878906px">어깨 / 관절 / 스포츠손상</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-80c7-be50-f165051951b6"><td id="EyR^" class="" style="width:309.3194580078125px"><strong>Digital Branding (콘텐츠 브랜딩)</strong></td><td id="bhQi" class="" style="width:88.9826431274414px">매우 강함</td><td id="\&gt;w}" class="" style="width:274.21876525878906px">유튜브 / 인스타 / 블로그 구조</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-80d2-b1f3-ee90e42033ea"><td id="EyR^" class="" style="width:309.3194580078125px"><strong>Orthobiologics (재생·생물학적 치료 영역)</strong></td><td id="bhQi" class="" style="width:88.9826431274414px">존재</td><td id="\&gt;w}" class="" style="width:274.21876525878906px">PRP / 줄기세포 / 카티스템 / 리제네텐</td></tr></div></tbody></table></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8003-bb52-ec7bdb226587"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-8095-913b-df615ba72636" class="">중요 포인트</h2></div><div style="display:contents" dir="auto"><p id="36760659-f941-80d3-9de3-d0717333a34b" class="">210정형외과는. <strong>&quot;MRI 찍고 주사 놓는 정형외과&quot; </strong>로 보기 어려움.</p></div><div style="display:contents" dir="auto"><h3 id="36760659-f941-80fd-8e30-cf8a4fd1bf00" class=""><strong>Movement-Centric Orthopedic Model</strong></h3></div><div style="display:contents" dir="auto"><p id="36760659-f941-806e-add7-f273a8b3e0e3" class="">(움직임 중심 정형외과 모델) 에 더 가까움.</p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8009-87d8-facdbfbf7972"/></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80a4-a668-f873c1227d45"/></div><div style="display:contents" dir="auto"><h1 id="36760659-f941-8020-a8d3-eb1c37e5d1f0" class="">5. 디지털 브랜딩 구조 분석</h1></div><div style="display:contents" dir="auto"><p id="36760659-f941-806e-9fec-df0cb6da0164" class="">병원 SNS 운영 수준을 넘어섬.</p></div><div style="display:contents" dir="auto"><h3 id="36760659-f941-8010-9c69-d06cf7bb75f5" class="">거의 <strong>Creator-Driven Hospital Model </strong>(콘텐츠 기반 브랜드 병원) 수준.</h3></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8070-b3d8-ebf1aa12ca13"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-80a4-bedf-d2c0574a63e3" class="">채널 구조</h2></div><div style="display:contents" dir="ltr"><table id="36760659-f941-80e7-b46c-d804d3de6927" class="simple-table"><thead class="simple-table-header"><div style="display:contents" dir="ltr"><tr id="36760659-f941-807d-8b89-d930cb0302ff"><th id="B{Jx" class="simple-table-header-color simple-table-header" style="width:244.89236450195312px">채널</th><th id="``Zy" class="simple-table-header-color simple-table-header" style="width:224.07640075683594px">역할</th></tr></div></thead><tbody><div style="display:contents" dir="ltr"><tr id="36760659-f941-8033-9411-ef239afb3ada"><td id="B{Jx" class="" style="width:244.89236450195312px"><strong>닥터힐러 최준하</strong></td><td id="``Zy" class="" style="width:224.07640075683594px">퍼스널브랜드 / 건강콘텐츠</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-80ad-85e1-c9349e167e6d"><td id="B{Jx" class="" style="width:244.89236450195312px"><strong>친절한 수술노트</strong></td><td id="``Zy" class="" style="width:224.07640075683594px">수술/전문성 강화</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-80af-8883-fa3d15f760f7"><td id="B{Jx" class="" style="width:244.89236450195312px"><strong>CJH MoveLab / 모션다방</strong></td><td id="``Zy" class="" style="width:224.07640075683594px">움직임·철학</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-8034-b45a-ccd6aa5530a8"><td id="B{Jx" class="" style="width:244.89236450195312px"><strong>210정형외과 IG</strong></td><td id="``Zy" class="" style="width:224.07640075683594px">병원 공식</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-80ca-8475-e902f22848d2"><td id="B{Jx" class="" style="width:244.89236450195312px"><strong>dr_choijunha IG</strong></td><td id="``Zy" class="" style="width:224.07640075683594px">개인브랜드</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-802f-8962-c13589ace9cd"><td id="B{Jx" class="" style="width:244.89236450195312px"><strong>블로그</strong></td><td id="``Zy" class="" style="width:224.07640075683594px">SEO(검색유입) / 장문콘텐츠</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-800d-803c-ff187ce34c4b"><td id="B{Jx" class="" style="width:244.89236450195312px"><strong>홈페이지</strong></td><td id="``Zy" class="" style="width:224.07640075683594px">Core Platform(핵심 플랫폼)</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-80a0-9fa9-ec1d18c98815"><td id="B{Jx" class="" style="width:244.89236450195312px"><strong>Inpock</strong></td><td id="``Zy" class="" style="width:224.07640075683594px">통합 허브</td></tr></div></tbody></table></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8052-b4eb-f7bf57c4c291"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-801d-8dbf-d0428af1df07" class="">전략적 의미</h2></div><div style="display:contents" dir="auto"><p id="36760659-f941-8058-b520-f7ce8ea18541" class="">이 부분은 윤지현 대표님께서 중요하게 보실 필요 있음.</p></div><div style="display:contents" dir="auto"><p id="36760659-f941-80a2-88d5-f9c3dcbc74ce" class=""><strong>&quot;콘텐츠 → 신뢰 → 유입 → 예약&quot; </strong>구조가 상당 부분 구축된 병원.</p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-805e-bbc7-fb88ea2d3d66"/></div><div style="display:contents" dir="auto"><p id="36760659-f941-8031-9862-e65e3d4820dc" class="">만약.  첨생 / 재생 / 연구 Capability가 추가될 경우.</p></div><div style="display:contents" dir="auto"><p id="36760659-f941-8084-864c-ec245b48671d" class=""><strong>브랜딩 / 환자교육 / 콘텐츠화 역량은 강할 가능성 높음.</strong></p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80ef-8f34-d4dc8f1a6d1e"/></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80ad-bc1a-c5685b1cf371"/></div><div style="display:contents" dir="auto"><h1 id="36760659-f941-80c1-9566-fb76c8a7814f" class="">6. 첨생 관련 현재 상태 (FACT vs HYPOTHESIS 구분)</h1></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-805a-8b74-f94dc8509f14" class="">🟢 FACT (확인사항)</h2></div><div style="display:contents" dir="auto"><p id="36760659-f941-80df-aff2-c2da3e7692e2" class="">공식 홈페이지 기준.  210정형외과는 실제로.</p></div><div style="display:contents" dir="auto"><p id="36760659-f941-8012-a00d-ffb706a58061" class=""><strong>줄기세포 클리닉</strong> 운영 메뉴 존재. (<a href="https://orthopedics210.com/stemcell?utm_source=chatgpt.com">정형외과210</a>) 포함.</p></div><div style="display:contents" dir="auto"><ul id="36760659-f941-8044-8554-cdfc69154357" class="bulleted-list"><li style="list-style-type:disc"><strong>자가골수 줄기세포 치료술 (Smart M Cell)</strong><div style="display:contents" dir="auto"><p id="36760659-f941-802f-8f0c-dbbec077f907" class="">(본인 골수에서 줄기세포 농축 후 주입)</p></div></li></ul></div><div style="display:contents" dir="auto"><ul id="36760659-f941-80f0-aae1-ed73cb03bf85" class="bulleted-list"><li style="list-style-type:disc"><strong>카티스템 </strong>(제대혈 유래 줄기세포 기반 연골재생 치료)</li></ul></div><div style="display:contents" dir="auto"><ul id="36760659-f941-80f1-a446-df148de5d710" class="bulleted-list"><li style="list-style-type:disc">관절내시경 기반 줄기세포 치료</li></ul></div><div style="display:contents" dir="auto"><p id="36760659-f941-808c-869f-f51e766f6a05" class="">공식 노출 확인. (<a href="https://orthopedics210.com/stemcell?utm_source=chatgpt.com">정형외과210</a>)</p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8077-94cc-da0439db5da9"/></div><div style="display:contents" dir="auto"><p id="36760659-f941-808e-b48b-d2becbff55cc" class="">또한. 최준하 대표원장 공식 인터뷰 기준.</p></div><div style="display:contents" dir="auto"><p id="36760659-f941-802d-94db-ed0194267353" class="">최근 관심 분야로 <strong>줄기세포 영역</strong> 언급 존재. (<a href="https://www.weeklypeople.net/view.do?seq=20692&amp;utm_source=chatgpt.com">위클리피플</a>)</p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8073-b74e-e77e8406b849"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-8048-b9b6-e6a78666ed81" class="">🟡 Working Hypothesis (작업가설)</h2></div><div style="display:contents" dir="auto"><p id="36760659-f941-80b5-b9d2-c6052c5f512c" class="">다만. 현재 공개 콘텐츠 전체 기준.</p></div><div style="display:contents" dir="auto"><p id="36760659-f941-8030-b397-f47e9daaedfc" class=""><strong>첨생 Direct Messaging</strong> 는 강하지 않음.</p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8079-8a74-c009a08650ec"/></div><div style="display:contents" dir="auto"><p id="36760659-f941-8059-8c12-fafcf95b8dd7" class="">현재 상태는.</p></div><div style="display:contents" dir="auto"><script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js" integrity="sha512-7Z9J3l1+EYfeaPKcGXu3MS/7T+w19WtKQY/n+xzmw4hZhJ9tyYmcUS+4QqAlzhicE5LAfMQSF3iFTK9bQdTxXg==" crossorigin="anonymous" referrerPolicy="no-referrer"></script><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism.min.css" integrity="sha512-tN7Ec6zAFaVSG3TpNAKtk4DOHNpSwKHxxrsiw4GHKESGPs5njn/0sMCUMl2svV4wo4BK/rCP7juYz+zx+l6oeQ==" crossorigin="anonymous" referrerPolicy="no-referrer"/><pre id="36760659-f941-80b1-a5f9-dfd54b333088" class="code code-wrap"><code style="white-space:pre-wrap;word-break:break-all">재생치료 관심 / 노출 = 확인
+첨생 전략축 여부 = 미확인</code></pre></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80a4-ab06-faef3ba9a0b8"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-80df-8acb-c478786c3012" class="">🔴 반드시 확인 필요</h2></div><div style="display:contents" dir="auto"><ol type="1" id="36760659-f941-80fc-b102-f4f370a9e9dd" class="numbered-list" start="1"><li>실제 줄기세포 운영수준                                                                                </li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="36760659-f941-8098-8e8c-ec12573d4216" class="numbered-list" start="2"><li>미라셀/Smart M Cell 실제 적용 적응증</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="36760659-f941-8046-b8d0-f57338d68b24" class="numbered-list" start="3"><li>시술빈도</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="36760659-f941-8039-8112-f0a6e43aef46" class="numbered-list" start="4"><li>환자군</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="36760659-f941-801a-9f0e-c28571881442" class="numbered-list" start="5"><li>병원 내 매출/전략 비중</li></ol></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8002-80f9-edc440bbd5c8"/></div><div style="display:contents" dir="auto"><p id="36760659-f941-80e7-8453-fafd0b9cd4f9" class="">
+</p></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-8058-807d-ec9782ae3fed" class="">[PART 2] 리뷰/운영분석 + SWOT + Hidden Strategic Opportunity + 박상만 부장 니즈분석</h2></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8050-901d-fa94c2e6420a"/></div><div style="display:contents" dir="auto"><h1 id="36760659-f941-80a8-9d0d-fcb496cba305" class="">7. 리뷰 / 운영 / 환자경험 분석</h1></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-80c3-9f41-d12fe7ac3c04" class="">환자경험 분석 요약</h2></div><div style="display:contents" dir="auto"><h3 id="36760659-f941-80c8-90df-edd66d7329e3" class="">결론. 현재까지 분석한 병원 데이터 중 <strong>상위권 수준 만족도 구조</strong>로 판단됨.</h3></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80d7-9312-f6322518ad87"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-80ab-8668-dd4f83283d63" class="">리뷰 특징 요약표</h2></div><div style="display:contents" dir="ltr"><table id="36760659-f941-80c0-b838-c4b3b2100583" class="simple-table"><thead class="simple-table-header"><div style="display:contents" dir="ltr"><tr id="36760659-f941-80e2-98d1-d9724737781f"><th id="SzNV" class="simple-table-header-color simple-table-header" style="width:150.99999237060547px">항목</th><th id="~AhZ" class="simple-table-header-color simple-table-header" style="width:191.50851440429688px">관찰 내용</th><th id="J=Iq" class="simple-table-header-color simple-table-header" style="width:242.42897033691406px">의미</th></tr></div></thead><tbody><div style="display:contents" dir="ltr"><tr id="36760659-f941-80be-84fe-d3c8ba3c4a53"><td id="SzNV" class="" style="width:150.99999237060547px"><strong>대표원장 만족도</strong></td><td id="~AhZ" class="" style="width:191.50851440429688px">매우 높음</td><td id="J=Iq" class="" style="width:242.42897033691406px">진료 신뢰 강함</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-8083-9c57-dfb3036dc8b4"><td id="SzNV" class="" style="width:150.99999237060547px"><strong>설명력</strong></td><td id="~AhZ" class="" style="width:191.50851440429688px">긍정 평가 많음</td><td id="J=Iq" class="" style="width:242.42897033691406px">의사-환자 커뮤니케이션 강점</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-8096-b722-d5ee5d04f4e5"><td id="SzNV" class="" style="width:150.99999237060547px"><strong>직원 불만</strong></td><td id="~AhZ" class="" style="width:191.50851440429688px">상대적으로 낮음</td><td id="J=Iq" class="" style="width:242.42897033691406px">운영품질 가능성</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-8000-910f-cb044bfbaef7"><td id="SzNV" class="" style="width:150.99999237060547px"><strong>병원시스템</strong></td><td id="~AhZ" class="" style="width:191.50851440429688px">큰 불만 패턴 약함</td><td id="J=Iq" class="" style="width:242.42897033691406px">SOP(표준운영체계) 가능성</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-8029-b364-f9f7a9e70492"><td id="SzNV" class="" style="width:150.99999237060547px"><strong>사진리뷰 특징</strong></td><td id="~AhZ" class="" style="width:191.50851440429688px"><strong>내성발톱 비중 높음</strong></td><td id="J=Iq" class="" style="width:242.42897033691406px">실제 환자볼륨 축 가능성</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-80d3-9b13-d00c69e46848"><td id="SzNV" class="" style="width:150.99999237060547px"><strong>주사후기 패턴</strong></td><td id="~AhZ" class="" style="width:191.50851440429688px">상대적으로 약함</td><td id="J=Iq" class="" style="width:242.42897033691406px">주사중심 병원 포지션 아님 가능성</td></tr></div></tbody></table></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80fa-9798-e557c68e555c"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-80bc-b8d9-c9bcf61d2c2f" class="">중요한 관찰 포인트 ①</h2></div><div style="display:contents" dir="auto"><p id="36760659-f941-80c4-aa22-cb8d31c6dd92" class="">일반 정형외과 리뷰는 보통.</p></div><div style="display:contents" dir="auto"><pre id="36760659-f941-8091-ad59-cf54a66629c6" class="code code-wrap"><code style="white-space:pre-wrap;word-break:break-all">원장 만족 높음 , BUT,
+
+직원 불친절
+대기 불만
+주사실 스트레스
+상담 피로</code></pre></div><div style="display:contents" dir="auto"><p id="36760659-f941-80d5-a34a-e2199cc7af7a" class="">패턴이 흔하지만,<strong>이 패턴이 상대적으로 약함.</strong></p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8021-9731-f0550b831a7e"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-808c-9f55-f32835fcad60" class="">🟡 Working Hypothesis (작업가설)</h2></div><div style="display:contents" dir="auto"><h3 id="36760659-f941-806e-89a5-e0a22a892903" class="">가설 A. <strong>직원 교육체계 / 서비스 SOP(표준 프로세스)</strong> 구축 수준 높음.</h3></div><div style="display:contents" dir="auto"><hr id="36760659-f941-806a-bd87-ff273e480ab4"/></div><div style="display:contents" dir="auto"><h3 id="36760659-f941-80b4-a236-eec4b01f32a7" class="">가설 B. <strong>조직문화 / 복지 / 역할분담 안정화</strong> 가능성.</h3></div><div style="display:contents" dir="auto"><hr id="36760659-f941-805b-9a52-e8ec99ac6122"/></div><div style="display:contents" dir="auto"><h3 id="36760659-f941-8099-bbf8-f449a4fd6ef8" class="">가설 C. <strong>직원 Burnout(번아웃·피로누적)</strong> 관리가 상대적으로 잘 되는 구조 가능성.</h3></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8027-96d4-f22693703e5d"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-807b-b62e-e0f071fbf66b" class="">🔴 미팅시 확인 가치 있음</h2></div><div style="display:contents" dir="auto"><p id="36760659-f941-80ea-8fe2-f86ba0052f22" class="">추천 질문.</p></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-80de-a467-d8468ba21f53" class="">&quot;210정형외과가 빠르게 성장하면서도 서비스 품질을 유지하는 방식이 궁금했습니다.&quot;</blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80f6-afaf-d86a939dca3a"/></div><div style="display:contents" dir="auto"><p id="36760659-f941-8058-b848-ced02b9d9c74" class="">이 질문 좋은 이유.</p></div><div style="display:contents" dir="auto"><p id="36760659-f941-80a0-ae4f-d5f9698289f3" class="">진료 얘기보다. <strong>조직운영 DNA</strong> 확인 가능.</p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8015-a0ba-d2794ceb7614"/></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8029-99d3-fcd2117d0605"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-807e-bc21-ec49cc97a911" class="">중요한 관찰 포인트 ②</h2></div><div style="display:contents" dir="auto"><h3 id="36760659-f941-80ab-a7ba-d5d346dcfce1" class="">내성발톱 리뷰 비중.</h3></div><div style="display:contents" dir="auto"><p id="36760659-f941-80ad-ae34-cea447c9deca" class="">(이 부분 가볍게 보면 안 됨.)</p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8054-93ff-e90bf763ee9b"/></div><div style="display:contents" dir="auto"><p id="36760659-f941-80c8-8c8b-cfe107360ec8" class="">왜냐하면. 홈페이지 / 블로그 / 리뷰.</p></div><div style="display:contents" dir="auto"><p id="36760659-f941-80f0-b8b5-dba4e8996ea6" class="">모두 보면. <strong>발·발목 / 내성발톱 축이 생각보다 강함.</strong></p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-800c-a890-f355c5e2f6c6"/></div><div style="display:contents" dir="auto"><h3 id="36760659-f941-80fa-bb26-dd1228c2d693" class="">가능성.</h3></div><div style="display:contents" dir="auto"><p id="36760659-f941-8034-a6b4-f113c89e984d" class="">210정형외과 실제 포트폴리오.</p></div><div style="display:contents" dir="auto"><p id="36760659-f941-8012-a586-d3eb67505f97" class="">단순. <strong>&quot;어깨 수술 중심&quot; </strong>보다.아래 구조일 수 있음.</p></div><div style="display:contents" dir="ltr"><table id="36760659-f941-80b4-b51b-d39b593e24a5" class="simple-table"><thead class="simple-table-header"><div style="display:contents" dir="ltr"><tr id="36760659-f941-8025-b7ad-c7f88a82b0ba"><th id="gI{=" class="simple-table-header-color simple-table-header" style="width:171.42361450195312px">치료축</th><th id="M[X&lt;" class="simple-table-header-color simple-table-header" style="width:156.71180725097656px">추정강도</th></tr></div></thead><tbody><div style="display:contents" dir="ltr"><tr id="36760659-f941-80ce-bc15-ef0059b3630e"><td id="gI{=" class="" style="width:171.42361450195312px">어깨 / 스포츠</td><td id="M[X&lt;" class="" style="width:156.71180725097656px">매우 강함</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-808e-99d5-ea4325ce7536"><td id="gI{=" class="" style="width:171.42361450195312px">MRI / 진단</td><td id="M[X&lt;" class="" style="width:156.71180725097656px">매우 강함</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-8054-ab93-d62573bea1d0"><td id="gI{=" class="" style="width:171.42361450195312px">발·발목 / 내성발톱</td><td id="M[X&lt;" class="" style="width:156.71180725097656px">강함</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-80df-b300-d71177546e74"><td id="gI{=" class="" style="width:171.42361450195312px">움직임 / 재활</td><td id="M[X&lt;" class="" style="width:156.71180725097656px">강함</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-80d9-8d8b-cd3be0abda39"><td id="gI{=" class="" style="width:171.42361450195312px">재생치료</td><td id="M[X&lt;" class="" style="width:156.71180725097656px">존재</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-805f-a4e3-c5fe074d7436"><td id="gI{=" class="" style="width:171.42361450195312px">관절강내주사 중심</td><td id="M[X&lt;" class="" style="width:156.71180725097656px">상대적 약함 가능성</td></tr></div></tbody></table></div><div style="display:contents" dir="auto"><hr id="36760659-f941-809c-8e6d-cadcc91f2338"/></div><div style="display:contents" dir="auto"><hr id="36760659-f941-803f-b1c3-c99a5a9a7079"/></div><div style="display:contents" dir="auto"><h1 id="36760659-f941-8032-8221-fff7a30c518c" class="">8. 관절강내주사 포지션 분석</h1></div><div style="display:contents" dir="auto"><hr id="36760659-f941-809f-b55c-e743657ccbe5"/></div><div style="display:contents" dir="auto"><p id="36760659-f941-8091-b906-e569ef2e83e2" class="">현재 분석상. 210정형외과는</p></div><div style="display:contents" dir="auto"><p id="36760659-f941-8004-86b7-d2fbaa3e5d69" class=""><strong>&quot;주사 중심 정형외과&quot;  </strong>느낌이 강하지 않음.</p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-805e-a94b-fa14db9c05ab"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-8038-a0cf-ce3755cb1ff6" class="">근거.</h2></div><div style="display:contents" dir="auto"><h3 id="36760659-f941-80e4-bc30-f6d721a836a9" class="">리뷰 패턴 분석.</h3></div><div style="display:contents" dir="auto"><p id="36760659-f941-808c-b0ed-f12b5a32fc44" class="">상대적으로 적음.</p></div><div style="display:contents" dir="auto"><ul id="36760659-f941-800f-a333-f5e7bd161706" class="bulleted-list"><li style="list-style-type:disc">연골주사 후기</li></ul></div><div style="display:contents" dir="auto"><ul id="36760659-f941-8038-825f-d58b65990fca" class="bulleted-list"><li style="list-style-type:disc">무릎주사 후기</li></ul></div><div style="display:contents" dir="auto"><ul id="36760659-f941-8097-b136-e7752d50485a" class="bulleted-list"><li style="list-style-type:disc">초음파주사 후기</li></ul></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8033-87d0-fc6e25b1166b"/></div><div style="display:contents" dir="auto"><h3 id="36760659-f941-8028-b717-e184c729e3c2" class="">반면.</h3></div><div style="display:contents" dir="auto"><p id="36760659-f941-802d-867d-face077813fe" class="">강하게 보이는 것.</p></div><div style="display:contents" dir="auto"><ul id="36760659-f941-808f-a9e7-ebf85bfa381b" class="bulleted-list"><li style="list-style-type:disc">설명</li></ul></div><div style="display:contents" dir="auto"><ul id="36760659-f941-800c-9573-dba7823fc1a9" class="bulleted-list"><li style="list-style-type:disc">수술</li></ul></div><div style="display:contents" dir="auto"><ul id="36760659-f941-8097-a838-cd82c549fb88" class="bulleted-list"><li style="list-style-type:disc">MRI</li></ul></div><div style="display:contents" dir="auto"><ul id="36760659-f941-805e-9e76-c592cecebf5a" class="bulleted-list"><li style="list-style-type:disc">움직임</li></ul></div><div style="display:contents" dir="auto"><ul id="36760659-f941-8063-aaf9-e167648e8a0f" class="bulleted-list"><li style="list-style-type:disc">회복</li></ul></div><div style="display:contents" dir="auto"><ul id="36760659-f941-80f6-b0ba-ec65dd8d43fc" class="bulleted-list"><li style="list-style-type:disc">내성발톱</li></ul></div><div style="display:contents" dir="auto"><ul id="36760659-f941-80a9-9b57-f4efc5cd089b" class="bulleted-list"><li style="list-style-type:disc">진단</li></ul></div><div style="display:contents" dir="auto"><hr id="36760659-f941-809a-a2f7-d2dfdd88d981"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-80a4-adf7-fd1ca8266baf" class="">하지만 주의.</h2></div><div style="display:contents" dir="auto"><h3 id="36760659-f941-80be-837c-e2139b51e050" class="">FACT.</h3></div><div style="display:contents" dir="auto"><p id="36760659-f941-80fe-870e-d3d2bafeb2e3" class="">210정형외과 공식 치료항목에는 실제 존재.</p></div><div style="display:contents" dir="auto"><ul id="36760659-f941-80b7-bc1b-e946ce3a2923" class="bulleted-list"><li style="list-style-type:disc">PRP(자가혈소판 풍부혈장 치료)</li></ul></div><div style="display:contents" dir="auto"><ul id="36760659-f941-805a-b433-e29493aa8332" class="bulleted-list"><li style="list-style-type:disc">연골주사</li></ul></div><div style="display:contents" dir="auto"><ul id="36760659-f941-806f-8dcf-fbd370ceee1b" class="bulleted-list"><li style="list-style-type:disc">PDRN(재생촉진 주사)</li></ul></div><div style="display:contents" dir="auto"><ul id="36760659-f941-80d3-8eaf-f394313d9d53" class="bulleted-list"><li style="list-style-type:disc">프롤로주사</li></ul></div><div style="display:contents" dir="auto"><p id="36760659-f941-8047-8c1b-d87ce910d661" class="">공식 노출 확인. (<a href="https://orthopedics210.com/stemcell?utm_source=chatgpt.com">정형외과210</a>)</p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80d3-9cb5-cf3ef822bba7"/></div><div style="display:contents" dir="auto"><h3 id="36760659-f941-80c7-beca-fab5d8053729" class="">따라서 결론.</h3></div><div style="display:contents" dir="auto"><p id="36760659-f941-80db-bdee-f96db7b0e9f1" class=""><strong>&quot;안 한다.&quot; 가 </strong>아님.</p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8095-bc90-c07bba67d7e3"/></div><div style="display:contents" dir="auto"><p id="36760659-f941-80c2-bf2a-ed18fec43d0b" class="">더 적절한 표현은,</p></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-80f7-8fa4-c2222ccb8ca9" class=""><strong>&quot;브랜드 중심축이 주사병원 느낌은 아님.&quot;</strong></blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80bc-b287-ce54fe0a7aa5"/></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8093-bb56-c2a5efb3cba1"/></div><div style="display:contents" dir="auto"><h1 id="36760659-f941-8059-ab74-c096b50ca0e9" class="">9. SWOT 분석</h1></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8009-bc71-eea8be556ce5"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-8062-91b4-ff37ad47befc" class="">🟢 S — Strength (강점)</h2></div><div style="display:contents" dir="ltr"><table id="36760659-f941-80bf-90c4-d5292280e5d5" class="simple-table"><thead class="simple-table-header"><div style="display:contents" dir="ltr"><tr id="36760659-f941-8036-8640-fd5d2239cbe2"><th id="?aBa" class="simple-table-header-color simple-table-header">영역</th><th id="zSQ}" class="simple-table-header-color simple-table-header" style="width:389.6423645019531px">내용</th></tr></div></thead><tbody><div style="display:contents" dir="ltr"><tr id="36760659-f941-8094-909f-d375a2f35e9d"><td id="?aBa" class=""><strong>브랜드력</strong></td><td id="zSQ}" class="" style="width:389.6423645019531px">콘텐츠/디지털 영향력 매우 강함</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-8086-a03a-d06ac699fa2d"><td id="?aBa" class=""><strong>협진구조</strong></td><td id="zSQ}" class="" style="width:389.6423645019531px">정형외과 + 마취통증 + 영상의학</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-80f6-a54b-f345439ec34c"><td id="?aBa" class=""><strong>진단역량</strong></td><td id="zSQ}" class="" style="width:389.6423645019531px">MRI·영상·정밀진단 Capability 강함</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-80ce-a486-fa5f7eb37925"><td id="?aBa" class=""><strong>철학차별화</strong></td><td id="zSQ}" class="" style="width:389.6423645019531px">움직임·슬로우조깅·소마틱스</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-80a4-9395-e45ac0fbf7be"><td id="?aBa" class=""><strong>환자경험</strong></td><td id="zSQ}" class="" style="width:389.6423645019531px">리뷰 완성도 매우 우수</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-80bd-85da-f15b78bd3827"><td id="?aBa" class=""><strong>운영구조</strong></td><td id="zSQ}" class="" style="width:389.6423645019531px">직원불만 패턴 상대적 약함</td></tr></div></tbody></table></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80cb-bbfd-c2649543af77"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-804e-88d2-d9f6ae73513c" class="">🟡 W — Weakness / 제한영역</h2></div><div style="display:contents" dir="auto"><p id="36760659-f941-802e-bca2-c2e0c100c270" class="">(문제점 표현보다 전략관점 접근)</p></div><div style="display:contents" dir="ltr"><table id="36760659-f941-806c-a782-f4ada2a9fd67" class="simple-table"><thead class="simple-table-header"><div style="display:contents" dir="ltr"><tr id="36760659-f941-80c8-bef2-ec0bb9d581e6"><th id="ScR^" class="simple-table-header-color simple-table-header" style="width:207.45834350585938px">영역</th><th id="qkPC" class="simple-table-header-color simple-table-header" style="width:309.5590515136719px">내용</th></tr></div></thead><tbody><div style="display:contents" dir="ltr"><tr id="36760659-f941-80f6-9ea7-ffd8c2052df0"><td id="ScR^" class="" style="width:207.45834350585938px"><strong>첨생 Identity</strong></td><td id="qkPC" class="" style="width:309.5590515136719px">공개 콘텐츠상 direct messaging 약함</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-80d0-b0da-cf16ff88f7f7"><td id="ScR^" class="" style="width:207.45834350585938px"><strong>Research Layer</strong></td><td id="qkPC" class="" style="width:309.5590515136719px">연구/임상/학술 메시지 상대적 약함</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-802c-a00c-ea2c0c21384d"><td id="ScR^" class="" style="width:207.45834350585938px"><strong>Orthobiologics 구조화</strong></td><td id="qkPC" class="" style="width:309.5590515136719px">재생치료가 전략축인지 불명확</td></tr></div></tbody></table></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8040-bdec-e5ca956a0901"/></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80c0-ab90-e52f9c4b7863"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-80cf-b4c7-ff644274e302" class="">🔵 O — Opportunity (전략확장 가능영역)</h2></div><div style="display:contents" dir="ltr"><table id="36760659-f941-807a-a511-cf6b7f189cc9" class="simple-table"><thead class="simple-table-header"><div style="display:contents" dir="ltr"><tr id="36760659-f941-80ec-8834-c11e0404aa93"><th id="DsUK" class="simple-table-header-color simple-table-header">영역</th><th id="d{tz" class="simple-table-header-color simple-table-header" style="width:312.9930725097656px">의미</th></tr></div></thead><tbody><div style="display:contents" dir="ltr"><tr id="36760659-f941-800b-95a8-e2cff1973ec0"><td id="DsUK" class=""><strong>Future Differentiation</strong></td><td id="d{tz" class="" style="width:312.9930725097656px">차세대 차별화 축 가능</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-80dd-85bf-e7c36acc74bb"><td id="DsUK" class=""><strong>Research / Academic Layer</strong></td><td id="d{tz" class="" style="width:312.9930725097656px">연구·임상·제도권 authority 확장</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-80d7-b6f6-eda6bcaadf5b"><td id="DsUK" class=""><strong>Orthobiologics Formalization</strong></td><td id="d{tz" class="" style="width:312.9930725097656px">재생치료 체계화 가능</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-8088-b979-ea4a8dfdf5ba"><td id="DsUK" class=""><strong>Precision Regenerative Model</strong></td><td id="d{tz" class="" style="width:312.9930725097656px">정밀진단 + 재생 + 움직임 모델 확장 가능</td></tr></div></tbody></table></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8029-aae6-fa20f480ec1f"/></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8090-b99a-f4b01422a044"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-80ee-8211-df24be7c1cd5" class="">🔴 T — Threat (장기 경쟁압박)</h2></div><div style="display:contents" dir="ltr"><table id="36760659-f941-80fe-94c4-dcba6d2a623e" class="simple-table"><thead class="simple-table-header"><div style="display:contents" dir="ltr"><tr id="36760659-f941-8074-aa07-f7a82705e9fd"><th id="H&gt;k[" class="simple-table-header-color simple-table-header" style="width:179.57986450195312px">영역</th><th id="|AdY" class="simple-table-header-color simple-table-header" style="width:329.0000305175781px">내용</th></tr></div></thead><tbody><div style="display:contents" dir="ltr"><tr id="36760659-f941-8088-be7e-f95a1b59f8cc"><td id="H&gt;k[" class="" style="width:179.57986450195312px"><strong>정형외과 경쟁심화</strong></td><td id="|AdY" class="" style="width:329.0000305175781px">서울권 경쟁 강함</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-80e1-96b6-c1ac9a826444"><td id="H&gt;k[" class="" style="width:179.57986450195312px"><strong>치료 평준화 위험</strong></td><td id="|AdY" class="" style="width:329.0000305175781px">MRI / 수술 / 도수 공급 증가</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-8068-add2-d18b10d06b44"><td id="H&gt;k[" class="" style="width:179.57986450195312px"><strong>차별화 재정의 필요성</strong></td><td id="|AdY" class="" style="width:329.0000305175781px">향후 “왜 210정형외과인가?” 질문 가능</td></tr></div></tbody></table></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80a8-9ada-d24b15fa3e54"/></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80ad-91fb-d3f771a27108"/></div><div style="display:contents" dir="auto"><h1 id="36760659-f941-8003-a515-ec3f84cfac79" class="">10. Hidden Strategic Opportunity</h1></div><div style="display:contents" dir="auto"><p id="36760659-f941-8064-bc3b-ec7ca3f0b2ba" class="">(숨은 전략확장 영역)</p></div><div style="display:contents" dir="auto"><p id="36760659-f941-80d4-84c7-d90d86d865ec" class="">210정형외과</p></div><div style="display:contents" dir="auto"><p id="36760659-f941-8021-a4b0-eb368c372feb" class=""><strong>문제병원 접근 금지.</strong></p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80c3-88cb-d973ac08e603"/></div><div style="display:contents" dir="auto"><p id="36760659-f941-803c-9168-d9ae292dbd10" class="">접근 프레임 변경.</p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-805d-a55a-e86cc6e3bc1e"/></div><div style="display:contents" dir="auto"><p id="36760659-f941-809f-a342-d4ba4cdeed2f" class="">❌ Pain Point 영업</p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8052-81e0-d61b5862d20e"/></div><div style="display:contents" dir="auto"><p id="36760659-f941-805b-9709-c31e97ec3fa1" class="">⭕ Strategic Growth Exploration (미래성장 탐색)</p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80ea-af73-d7bd82411c6d"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-8053-8f6f-d46e39337097" class="">Opportunity ①</h2></div><div style="display:contents" dir="auto"><h3 id="36760659-f941-8091-a34b-c60eef1a2acf" class="">“다음 성장축은 무엇인가?”</h3></div><div style="display:contents" dir="auto"><p id="36760659-f941-8092-b6de-f77f5f8f4269" class="">가장 중요한 질문.</p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80bd-8dcf-f24da9308675"/></div><div style="display:contents" dir="auto"><p id="36760659-f941-8039-8dcd-e0268ae20198" class="">현재 210정형외과는 이미 강함.</p></div><div style="display:contents" dir="auto"><p id="36760659-f941-806a-b770-c3855388b534" class="">그러면.</p></div><div style="display:contents" dir="auto"><p id="36760659-f941-8073-a026-ceef15953ccd" class="">전략실 관점 질문은 보통.</p></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-803a-8c87-dd923ef607e9" class=""><strong>&quot;우리가 앞으로 어디로 갈 것인가?&quot;</strong></blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8049-8765-eedbe31f24ee"/></div><div style="display:contents" dir="auto"><p id="36760659-f941-8016-98a0-ea18b28aa728" class="">가능 후보.</p></div><div style="display:contents" dir="ltr"><table id="36760659-f941-8083-a779-e40dd00e437e" class="simple-table"><thead class="simple-table-header"><div style="display:contents" dir="ltr"><tr id="36760659-f941-8063-baa2-d25760142f3f"><th id="cGZx" class="simple-table-header-color simple-table-header" style="width:147.00000762939453px">성장축</th><th id="Ptsv" class="simple-table-header-color simple-table-header">가능성</th></tr></div></thead><tbody><div style="display:contents" dir="ltr"><tr id="36760659-f941-80fc-b5d4-ccc82622fe88"><td id="cGZx" class="" style="width:147.00000762939453px">수술고도화</td><td id="Ptsv" class="">있음</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-8009-8603-fe54408318e3"><td id="cGZx" class="" style="width:147.00000762939453px">스포츠 / 움직임</td><td id="Ptsv" class="">매우 높음</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-8032-92cd-e2967f282635"><td id="cGZx" class="" style="width:147.00000762939453px">재생치료</td><td id="Ptsv" class="">가능</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-804a-85d3-ea489e04c019"><td id="cGZx" class="" style="width:147.00000762939453px">연구 / 학술</td><td id="Ptsv" class="">미확인</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-8033-ba72-f3460cc870c4"><td id="cGZx" class="" style="width:147.00000762939453px">브랜드 확장</td><td id="Ptsv" class="">가능</td></tr></div></tbody></table></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8090-80d3-e8d31cffd729"/></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8095-8905-cab6f461cc36"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-8080-bdb3-ebeda0cce03b" class="">Opportunity ②</h2></div><div style="display:contents" dir="auto"><h3 id="36760659-f941-809f-9953-e22ed72a2ac9" class="">Research / Academic Layer 구축</h3></div><div style="display:contents" dir="auto"><p id="36760659-f941-806c-9388-dae399299be0" class="">현재 210정형외과</p></div><div style="display:contents" dir="auto"><p id="36760659-f941-8003-8093-f83a86792c8c" class=""><strong>콘텐츠 Authority(영향력)</strong> 는 강함.</p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8014-a43e-d81a8a21edd3"/></div><div style="display:contents" dir="auto"><p id="36760659-f941-8082-a7f8-e1ff2aad4c12" class="">반면.</p></div><div style="display:contents" dir="auto"><p id="36760659-f941-8025-a7bb-d68817dee3fd" class="">상대적으로 약한 영역.</p></div><div style="display:contents" dir="auto"><ul id="36760659-f941-80e5-b724-f033e4493eef" class="bulleted-list"><li style="list-style-type:disc">임상연구</li></ul></div><div style="display:contents" dir="auto"><ul id="36760659-f941-800c-86cb-fd8b2ab8de4a" class="bulleted-list"><li style="list-style-type:disc">IRB(임상연구심의위원회)</li></ul></div><div style="display:contents" dir="auto"><ul id="36760659-f941-80e2-99ed-e7f34fdcf3cb" class="bulleted-list"><li style="list-style-type:disc">학술포지션</li></ul></div><div style="display:contents" dir="auto"><ul id="36760659-f941-807b-957d-e3cad2859559" class="bulleted-list"><li style="list-style-type:disc">첨생 실시기관 Narrative(스토리)</li></ul></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80d6-b353-c8314331fa5e"/></div><div style="display:contents" dir="auto"><p id="36760659-f941-80c4-9d79-d4b793363a7e" class="">여기 향후 접점 가능성 존재.</p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-806d-86e5-d2b4e9097f3b"/></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8014-bdc0-c58a4447b705"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-80bd-af14-d4e63c4d74c6" class="">Opportunity ③</h2></div><div style="display:contents" dir="auto"><h3 id="36760659-f941-8044-a0ea-df2dc1a7b529" class="">Existing Regenerative Assets Structure</h3></div><div style="display:contents" dir="auto"><p id="36760659-f941-80cd-9d25-d61bb3a60379" class="">현재 이미 확인.</p></div><div style="display:contents" dir="auto"><ul id="36760659-f941-802e-a686-e65dc195c1b5" class="bulleted-list"><li style="list-style-type:disc">줄기세포 클리닉</li></ul></div><div style="display:contents" dir="auto"><ul id="36760659-f941-801e-b296-ed3f1ce9cb47" class="bulleted-list"><li style="list-style-type:disc">자가골수 줄기세포</li></ul></div><div style="display:contents" dir="auto"><ul id="36760659-f941-804b-bb3b-d2d9713e5d0d" class="bulleted-list"><li style="list-style-type:disc">카티스템</li></ul></div><div style="display:contents" dir="auto"><ul id="36760659-f941-8039-8692-ed5e9bfe496a" class="bulleted-list"><li style="list-style-type:disc">PRP</li></ul></div><div style="display:contents" dir="auto"><ul id="36760659-f941-8039-9d33-db07f323208c" class="bulleted-list"><li style="list-style-type:disc">리제네텐</li></ul></div><div style="display:contents" dir="auto"><ul id="36760659-f941-807e-b552-f724cdbd9c08" class="bulleted-list"><li style="list-style-type:disc">테넥스</li></ul></div><div style="display:contents" dir="auto"><p id="36760659-f941-806e-a8d6-e9773069ade0" class="">공식 노출 확인. (<a href="https://orthopedics210.com/stemcell?utm_source=chatgpt.com">정형외과210</a>)</p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80b4-a176-d2a8346852c7"/></div><div style="display:contents" dir="auto"><p id="36760659-f941-80eb-94ea-e18bd5e3cb43" class="">질문.</p></div><div style="display:contents" dir="auto"><p id="36760659-f941-80af-97c2-d2084f18d40c" class="">핵심.</p></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-80da-9b95-dbfa2c231ce8" class="">이것이. <strong>병원 전략축인가?</strong></blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-800f-8b4d-fccb82bed27f"/></div><div style="display:contents" dir="auto"><p id="36760659-f941-8032-87f1-e926163da4a3" class="">아니면.</p></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-8059-b46b-e4a6ca95e517" class=""><strong>치료옵션 중 하나인가?</strong></blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8057-a5db-fa055d18946b"/></div><div style="display:contents" dir="auto"><p id="36760659-f941-80e0-8f87-d25daed11aa6" class="">이 차이가 매우 중요.</p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-800e-b5ff-cd21b6fdb8c7"/></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80e9-8c78-f818c895acc4"/></div><div style="display:contents" dir="auto"><h1 id="36760659-f941-80fc-bf83-c2349af48dde" class="">11. 박상만 부장 니즈분석</h1></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8078-b328-fc0a03bdc5e1"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-80b1-b417-ff60c947413c" class="">현재 가장 유력한 시나리오</h2></div><div style="display:contents" dir="ltr"><table id="36760659-f941-80c2-8106-d67b55042b55" class="simple-table"><thead class="simple-table-header"><div style="display:contents" dir="ltr"><tr id="36760659-f941-807e-be57-c312ab0d1255"><th id="R?&gt;C" class="simple-table-header-color simple-table-header" style="width:173.37783813476562px">시나리오</th><th id="dDgM" class="simple-table-header-color simple-table-header" style="width:97.99999237060547px">가능성</th><th id="UeHe" class="simple-table-header-color simple-table-header" style="width:161.50851440429688px">코멘트</th></tr></div></thead><tbody><div style="display:contents" dir="ltr"><tr id="36760659-f941-805b-80bf-e8993b75942e"><td id="R?&gt;C" class="" style="width:173.37783813476562px"><strong>전략기획 검토</strong></td><td id="dDgM" class="" style="width:97.99999237060547px">높음</td><td id="UeHe" class="" style="width:161.50851440429688px">현재 최우선 가설</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-8074-9f3f-eabfcf4393cc"><td id="R?&gt;C" class="" style="width:173.37783813476562px"><strong>신규 성장동력 탐색</strong></td><td id="dDgM" class="" style="width:97.99999237060547px">높음</td><td id="UeHe" class="" style="width:161.50851440429688px">전략실 역할과 부합</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-8019-9347-e2259d3e0b6d"><td id="R?&gt;C" class="" style="width:173.37783813476562px"><strong>대표원장 강한 Drive</strong></td><td id="dDgM" class="" style="width:97.99999237060547px">미확인</td><td id="UeHe" class="" style="width:161.50851440429688px">추가 확인 필요</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-8056-b6e4-dbcf920f6b54"><td id="R?&gt;C" class="" style="width:173.37783813476562px"><strong>재생영역 구조화 고민</strong></td><td id="dDgM" class="" style="width:97.99999237060547px">가능</td><td id="UeHe" class="" style="width:161.50851440429688px">공식 노출 존재</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-806d-810f-c97accf04176"><td id="R?&gt;C" class="" style="width:173.37783813476562px"><strong>단순 정보수집 문의</strong></td><td id="dDgM" class="" style="width:97.99999237060547px">가능</td><td id="UeHe" class="" style="width:161.50851440429688px">배제 불가</td></tr></div></tbody></table></div><div style="display:contents" dir="auto"><hr id="36760659-f941-804d-939c-e91ca8fbf245"/></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8087-b581-c00c899a98ba"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-80de-a3d8-e0d2eb3945a7" class="">왜 전략기획 가설을 보는가?</h2></div><div style="display:contents" dir="auto"><p id="36760659-f941-80dc-8530-d8e721f06951" class="">중요.</p></div><div style="display:contents" dir="auto"><p id="36760659-f941-8005-8887-d5113ae16606" class="">문의자.</p></div><div style="display:contents" dir="auto"><p id="36760659-f941-80d1-b4f4-eebbd7ecf2fc" class=""><strong>최준하 대표원장 아님.</strong></p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80af-8178-d8317519de86"/></div><div style="display:contents" dir="auto"><p id="36760659-f941-80b7-afcf-ff8417507a97" class=""><strong>박상만 부장(경영지원/전략기획)</strong></p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8026-933c-c98a302032ac"/></div><div style="display:contents" dir="auto"><p id="36760659-f941-803d-9305-d905a03d0692" class="">이건 의미 있음.</p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80a6-96cd-cc40b1a99f00"/></div><div style="display:contents" dir="auto"><p id="36760659-f941-80ef-ab99-f0af40575013" class="">즉. 현재 질문은.</p></div><div style="display:contents" dir="auto"><p id="36760659-f941-80c9-8f80-dc42253d898a" class="">단순.<strong>&quot;원장님 관심사&quot; </strong>가 아니라.</p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-805f-8ea1-e7cef7764d43"/></div><div style="display:contents" dir="auto"><p id="36760659-f941-80c6-ab0c-e63bbc470c77" class="">가능성.</p></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-805c-ab13-d01a7ed5b73b" class=""><strong>&quot;병원의 미래 Capability(전문역량) 검토&quot;</strong></blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80fa-a4af-d6fbbde53c88"/></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8057-a48c-c67b6b9f31d8"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-803a-8b56-ec4448b8bc3c" class="">🔴 박상만 부장 미팅에서 반드시 확보해야 할 것</h2></div><div style="display:contents" dir="ltr"><table id="36760659-f941-80d1-9160-e7e560cf0aae" class="simple-table"><thead class="simple-table-header"><div style="display:contents" dir="ltr"><tr id="36760659-f941-8097-9105-c4ae76bb72ee"><th id="aG:P" class="simple-table-header-color simple-table-header">항목</th><th id="[kpg" class="simple-table-header-color simple-table-header">중요도</th></tr></div></thead><tbody><div style="display:contents" dir="ltr"><tr id="36760659-f941-80fc-bf61-f1cd7829dd9c"><td id="aG:P" class="">문의 Origin(시작배경)</td><td id="[kpg" class="">★★★★★</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-80e8-aa10-f6ec6c8f4fa1"><td id="aG:P" class="">실제 줄기세포 운영수준</td><td id="[kpg" class="">★★★★★</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-80ab-9788-d41018447284"><td id="aG:P" class="">3~5년 성장방향</td><td id="[kpg" class="">★★★★★</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-8092-87a9-d5409ed261b0"><td id="aG:P" class="">최종 Decision Maker(의사결정권자)</td><td id="[kpg" class="">★★★★★</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-8016-9bef-e0f88913107f"><td id="aG:P" class="">첨생 기대효과</td><td id="[kpg" class="">★★★★☆</td></tr></div></tbody></table></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80e9-9a4c-cba6abd4c35c"/></div><div style="display:contents" dir="auto"><hr id="36760659-f941-809f-984a-ca1d6a2c5d48"/></div><div style="display:contents" dir="auto"><h1 id="36760659-f941-80a9-8e66-f4ac49285629" class="">12. 박상만 부장 예상 니즈 — 우선순위 추정</h1></div><div style="display:contents" dir="ltr"><table id="36760659-f941-8078-be16-dbffcb3ad093" class="simple-table"><thead class="simple-table-header"><div style="display:contents" dir="ltr"><tr id="36760659-f941-80fb-b163-c283a40fa51a"><th id="R]tM" class="simple-table-header-color simple-table-header">우선순위</th><th id="Phuq" class="simple-table-header-color simple-table-header" style="width:241.72442626953125px">예상 니즈</th></tr></div></thead><tbody><div style="display:contents" dir="ltr"><tr id="36760659-f941-80db-8191-ddc20ea05775"><td id="R]tM" class=""><strong>1순위</strong></td><td id="Phuq" class="" style="width:241.72442626953125px">미래 성장축 탐색</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-80d6-8c96-da6a890511d6"><td id="R]tM" class=""><strong>2순위</strong></td><td id="Phuq" class="" style="width:241.72442626953125px">차별화 Capability 검토</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-804e-ba0e-e9181355c8f5"><td id="R]tM" class=""><strong>3순위</strong></td><td id="Phuq" class="" style="width:241.72442626953125px">재생영역 구조화</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-80eb-a8d1-f1ece112eba1"><td id="R]tM" class=""><strong>4순위</strong></td><td id="Phuq" class="" style="width:241.72442626953125px">연구/브랜딩 확장</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-80f8-9d27-fbd15e2e0f4a"><td id="R]tM" class=""><strong>5순위</strong></td><td id="Phuq" class="" style="width:241.72442626953125px">단순 신규치료 검토</td></tr></div></tbody></table></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80aa-ab1a-c3885b90de27"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-80d1-b2fa-fb54536efea6" class="">[PART 3] 박상만 부장 예상 질문 ↔ 추천 대응 / 윤지현 대표님 역제안 카드 / 미팅 후 Follow-up 전략 / Final Positioning</h2></div><div style="display:contents" dir="auto"><hr id="36760659-f941-805c-8bdc-c58e11d93963"/></div><div style="display:contents" dir="auto"><h1 id="36760659-f941-8070-8dc1-ffca99ea1840" class="">13. 박상만 부장 예상 질문 ↔ 추천 대응 전략</h1></div><div style="display:contents" dir="auto"><p id="36760659-f941-8026-8b93-f7a5c0f6ff0a" class="">중요.</p></div><div style="display:contents" dir="auto"><p id="36760659-f941-8007-94a4-e3e2294f710c" class="">여기서는.</p></div><div style="display:contents" dir="auto"><p id="36760659-f941-8047-b7c9-e48d45ecceca" class=""><strong>설명형 대응</strong>보다.</p></div><div style="display:contents" dir="auto"><p id="36760659-f941-806d-81a3-ebe63519a1c9" class=""><strong>탐색형 + 전략형 대응</strong>이 중요.</p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8020-9f36-cd234b0487be"/></div><div style="display:contents" dir="auto"><h1 id="36760659-f941-809b-903e-e1708c3cbf1f" class="">예상 질문 ①</h1></div><div style="display:contents" dir="auto"><h3 id="36760659-f941-80ee-9835-c7b9346c1d55" class="">“첨단재생의료 실시기관이 정확히 무엇인가요?”</h3></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80ac-b57f-f4dd3cc65d2b"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-80a1-b7f4-c9d9aaa3da34" class="">질문 의도</h2></div><div style="display:contents" dir="auto"><p id="36760659-f941-80c5-a480-e20e5f018488" class="">표면 질문.</p></div><div style="display:contents" dir="auto"><p id="36760659-f941-802a-a4c5-e4db0b80a8e5" class="">       ↓</p></div><div style="display:contents" dir="auto"><p id="36760659-f941-80a2-ab77-da494334d742" class="">실제 의미.</p></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-809b-99b0-e17a2aae9af3" class=""><strong>“우리 병원에 어떤 의미가 있죠?”</strong></blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-805a-a92a-dc3407b69151"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-80ce-abcb-d4ef84c25b11" class="">❌ 비추천 답변</h2></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-8096-a3d9-e727ce9ad8ea" class="">정부사업입니다.</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-80a1-99b3-ccbaf2495252" class="">많이 합니다.</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-80d2-8a26-fa9cd9afe65f" class="">제도입니다.</blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8007-b3b2-caf8d02e3781"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-8017-9fce-e80845ba8bb0" class="">⭕ 추천 대응</h2></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-80b9-9da8-f73cd1b635f6" class="">쉽게 말씀드리면.</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-8082-89fb-fbf427df301f" class=""><strong>첨단재생의료 실시기관</strong>은.</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-80dd-a2b1-c450e1cf6859" class="">병원이.</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-80d0-b773-d1e1557ea204" class=""><strong>세포·재생의료 기반 치료나 임상연구를 제도권 안에서 수행할 수 있는 Capability(전문역량 구조)</strong> </blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80e0-9887-d0745f8cb4c0"/></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-8052-86b3-ee75cc947ebe" class="">다만.</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-806d-b75b-c4774ebedbbf" class=""><strong>모든 병원이 반드시 해야 하는 영역은 아닙니다.</strong></blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80cb-94df-fea610d77c3b"/></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-80d0-8dfe-f5677a5044ff" class="">오히려.</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-8042-8aa3-c87892173a81" class="">210정형외과처럼 이미.</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-806b-b6b1-d959887e1e1a" class=""><strong>정밀진단 + 협진 + 재생치료 요소 + 콘텐츠 역량</strong></blockquote></div><div style="display:contents" dir="auto"><p id="36760659-f941-8097-92da-c8d45f40e468" class="">을 가진 병원은.</p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8032-b711-f51809e0de7e"/></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-80b9-b6ee-f116dfad7095" class="">향후 어떤 성장방향을 고민하시는지에 따라.</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-8045-9e73-f988e829ff60" class="">의미가 완전히 달라질 수 있다고 생각합니다.</blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80b0-83ae-e1a57d5b9349"/></div><div style="display:contents" dir="auto"><h1 id="36760659-f941-80d8-96df-dfc9306a20b7" class="">예상 질문 ②</h1></div><div style="display:contents" dir="auto"><h3 id="36760659-f941-802f-a305-f22f0ef9aa9f" class="">“우리 병원에 왜 필요하다고 보시나요?”</h3></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8044-830f-dbf807657b12"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-8042-b927-e524ba76a757" class="">질문 의도</h2></div><div style="display:contents" dir="auto"><p id="36760659-f941-801c-a10b-ef458de1a258" class="">매우 중요. 실질적 질문.</p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8028-90b2-cc9f3fbe9fc7"/></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-80b3-8d70-c545165290a9" class=""><strong>&quot;당신들은 왜 우리에게 이걸 말하는가?&quot;</strong></blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80a4-9710-e2f4b7688c4f"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-805f-9bd7-f1672a41c2d9" class="">❌ 금지 접근</h2></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-80d7-80b7-f5a4999f3d0c" class="">꼭 필요합니다.</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-80fe-a60a-fee815a22cb2" class="">반드시 하셔야 합니다.</blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8077-b0fb-e56bdf3d9ea9"/></div><div style="display:contents" dir="auto"><p id="36760659-f941-800b-8722-cb19bf58deb8" class="">210정형외과에는. <strong>이 프레임 비추천.</strong></p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8097-9f3c-cfa6ee13b003"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-80aa-8917-e0d76c23809b" class="">⭕ 추천 대응</h2></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-80ae-a1d7-d6f66abec02e" class="">사실.</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-8091-bf89-dcba88e7f3e9" class="">사전 분석을 하면서 느낀 점은.</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-807e-8416-e63cfbdbf72c" class=""><strong>210정형외과는 이미 굉장히 높은 완성도를 가진 병원</strong>이라는 부분이었습니다.</blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8021-bc80-fdf6b916044f"/></div><div style="display:contents" dir="auto"><p id="36760659-f941-80e0-b8e2-fdc9c1379f8c" class="">이후.</p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8047-9d03-ca133dd6b178"/></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-8075-880f-ede7263db8a7" class="">그래서 오히려 궁금했습니다.</blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80cd-b205-f71caaa161c6"/></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-80a8-ae62-e00b5a69bb40" class="">210정형외과의 다음 성장축이.</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-80e7-b3be-ec94d657402c" class="">• 수술고도화인지• 스포츠/움직임 확장인지• 재생치료 구조화인지• 연구/학술축인지</blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80fe-a893-c5417a314944"/></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-80d7-9065-eb9137936601" class="">그 방향에 따라.</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-8012-831d-f30e9f470669" class="">첨생 검토 의미는 완전히 달라질 수 있다고 생각했습니다.</blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8012-95a0-c697b2b3eba1"/></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8008-8889-dec00ea8f4bd"/></div><div style="display:contents" dir="auto"><h1 id="36760659-f941-8065-8a5a-fc6900dd821e" class="">예상 질문 ③</h1></div><div style="display:contents" dir="auto"><h3 id="36760659-f941-808e-9720-daa08b5f79f0" class="">“다른 정형외과도 많이 하나요?”</h3></div><div style="display:contents" dir="auto"><hr id="36760659-f941-801f-bd3e-c0240a35eef5"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-80d8-bef8-ddad6139a580" class="">질문 의도</h2></div><div style="display:contents" dir="auto"><p id="36760659-f941-8032-9c88-c819060cdb69" class="">시장비교.</p></div><div style="display:contents" dir="auto"><p id="36760659-f941-8077-b9be-dd772d9af17c" class="">Benchmarking.</p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-806b-ac90-cb3497073194"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-8008-bc71-eb5ad8c9517e" class="">추천 대응</h2></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-805b-ad60-fc2d7e7d0dc2" class="">아직까지. <strong>정형외과 전체에서 일반화된 모델은 아닙니다.</strong></blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8075-b2ed-e1461fdb141b"/></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-80bc-a939-f258f90ca2bd" class="">다만.</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-809a-bc9a-ec25aabd8a64" class="">일부.<strong>관절·재생 특화병원</strong>이나. <strong>연구지향 병원</strong>에서는.</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-807d-8495-dd52110e5562" class="">점진적으로 검토하거나 구축하는 사례들이 있습니다.</blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-803a-be68-cdc5821cdefa"/></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-806d-8f31-e0ca33735cd9" class="">다만. 210정형외과는. <strong>단순 모방 접근보다.</strong></blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-8011-99aa-d8344855e4b1" class="">병원 고유 방향성과 맞는지 여부가 더 중요하다고 생각했습니다.</blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8003-875e-ebee468afd7a"/></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80ab-9b05-cc6d0b9b54d6"/></div><div style="display:contents" dir="auto"><h1 id="36760659-f941-806d-8080-f5779207bfea" class="">예상 질문 ④</h1></div><div style="display:contents" dir="auto"><h3 id="36760659-f941-80b3-a6d4-d0e4444b1b56" class="">“ROI(투자대비효과) 있나요?”</h3></div><div style="display:contents" dir="auto"><p id="36760659-f941-80db-a312-fff5f9c2ffd0" class="">(경영지원/전략실 가능성 높음)</p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80da-8d1a-f50b56ed1e74"/></div><div style="display:contents" dir="auto"><h3 id="36760659-f941-80c4-b810-f0016d4ba272" class="">⭕ 추천.</h3></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-80ac-b40f-f3a933f9173c" class="">단기 직접매출 관점으로 접근하면.</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-8008-b36d-cf6807290c5a" class="">오히려 기대와 다를 수 있습니다.</blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-800f-a975-cec1bada8864"/></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-804e-bb6e-c5238a45b3c1" class="">첨생은.</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-8093-9927-d9e59936995b" class=""><strong>단순 신규시술 도입</strong>보다.</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-80c8-93d7-edace4399137" class=""><strong>Capability Build-up (전문역량 구축)</strong> 성격이 더 강합니다.</blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80ea-8ac9-da0cb2947bc9"/></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-80b8-abba-cec5080ed69b" class="">다만.향후.</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-80a0-91c8-cd40a4cb6040" class="">• 연구 • 차별화 • 재생치료 체계화</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-80cb-84c0-dc30fb7a4f86" class="">방향을 고민하신다면. 의미는 달라질 수 있습니다.</blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-808a-bb2c-ecd9589bb7b8"/></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8057-b13c-db3bbc78bb9a"/></div><div style="display:contents" dir="auto"><h1 id="36760659-f941-80eb-8890-c63b150d1b85" class="">예상 질문 ⑤</h1></div><div style="display:contents" dir="auto"><h3 id="36760659-f941-8076-be8e-dbcc75e1146d" class="">“우리 병원 수준에서 현실적으로 가능한가요?”</h3></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8024-90d7-c5f5e538ade0"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-8084-80c3-eef2edcd683c" class="">추천 대응.</h2></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-802f-aa88-c6d05a97d4e5" class="">실제 가능 여부는.</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-804b-8ea5-f5f908b8b30b" class="">현재 운영 수준을 먼저 봐야 할 것 같습니다.</blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80b6-826b-d6e0c856d0eb"/></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-803e-97f4-c6b4d7caabb2" class="">특히.</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-800f-9952-f909c4681bdd" class="">• 줄기세포 실제 운영범위</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-8001-847c-e4afaf9ed5cf" class="">• 내부 니즈</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-80f0-a521-f01cd85e9933" class="">• 전략방향</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-8059-b7e2-ff8a6c1d07d7" class="">확인이 선행되어야 합니다.</blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-806f-8472-d00f1ceaacf6"/></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-80f9-b8b5-ecc55a4d948c" class="">그래서 오늘은 먼저.</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-801e-934d-ea29295a76c6" class=""><strong>210정형외과의 현재 방향성을 이해하는 것이 우선</strong>이라고 생각했습니다.</blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-808d-b11d-f7ce1b8fa100"/></div><div style="display:contents" dir="auto"><hr id="36760659-f941-807b-986c-e63852e75905"/></div><div style="display:contents" dir="auto"><h1 id="36760659-f941-804c-aa81-dd49dbb58b86" class="">14. 윤지현 대표님 실전 질문 카드</h1></div><div style="display:contents" dir="auto"><h3 id="36760659-f941-8057-9fae-d8f3a943cd17" class="">(역질문 / 탐색질문 / 역제안 준비)</h3></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8046-8837-d706facee70f"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-8051-8180-eadd1f3d40a3" class="">🔴 반드시 질문해야 할 것 TOP5</h2></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80c6-8b21-dbf8be62bd91"/></div><div style="display:contents" dir="auto"><h3 id="36760659-f941-808d-91f2-d1aa477db674" class="">Q1. 문의 Origin(시작배경)</h3></div><div style="display:contents" dir="auto"><p id="36760659-f941-8077-98e8-f6743a2ef83a" class="">가장 중요.</p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8099-9353-ce37f9777a46"/></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-808c-b127-ea648e5aab91" class="">이번 검토가. <strong>대표원장님 임상적 관심</strong>에서 시작된 것인지.</blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-803f-81dd-dea5fb66c431"/></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-805d-824a-d3b41ab32976" class="">아니면.  <strong>전략기획 차원의 미래 검토</strong>인지.</blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8080-985b-e3dc8353733c"/></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-8078-8069-eea3d6ca17c4" class="">혹은. 현재 운영 중인 재생영역과 연결되는 고민인지.</blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8071-8b34-e8c098ccfa60"/></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8064-b28c-ff5db300b417"/></div><div style="display:contents" dir="auto"><h3 id="36760659-f941-80ff-831f-fdadfdacd1b5" class="">Q2. 210정형외과의 3~5년 성장전략</h3></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80aa-9066-c29587aac854"/></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-80a8-99c6-e0ec3a418b90" class="">향후 210정형외과의 성장방향을. 어떤 축으로 보고 계신지 궁금합니다.</blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-809f-a060-cf1398af5d94"/></div><div style="display:contents" dir="auto"><p id="36760659-f941-80ec-8431-fb632704b2b5" class="">선택지 예시.</p></div><div style="display:contents" dir="auto"><ul id="36760659-f941-80c9-8970-fc61761c60d8" class="bulleted-list"><li style="list-style-type:disc">수술</li></ul></div><div style="display:contents" dir="auto"><ul id="36760659-f941-80dd-bd1e-ee5424c7f739" class="bulleted-list"><li style="list-style-type:disc">스포츠/움직임</li></ul></div><div style="display:contents" dir="auto"><ul id="36760659-f941-80bc-a70f-c1f78d5ba43a" class="bulleted-list"><li style="list-style-type:disc">재생</li></ul></div><div style="display:contents" dir="auto"><ul id="36760659-f941-80f9-b1eb-f9a33b4bc4ad" class="bulleted-list"><li style="list-style-type:disc">연구</li></ul></div><div style="display:contents" dir="auto"><ul id="36760659-f941-80b9-87ee-ee2384a67716" class="bulleted-list"><li style="list-style-type:disc">브랜드 고도화</li></ul></div><div style="display:contents" dir="auto"><hr id="36760659-f941-804f-9864-e7f08e599228"/></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80e2-8ca2-d7ef0b11e7b6"/></div><div style="display:contents" dir="auto"><h3 id="36760659-f941-8007-bbc3-f4a385249245" class="">Q3. 줄기세포 / 미라셀 실제 운영 수준</h3></div><div style="display:contents" dir="auto"><p id="36760659-f941-8005-842a-ec55c5ab6927" class="">(매우 중요)</p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8072-a69c-d7e6d2118fbf"/></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-80e8-9da7-e6bd7e0dab2f" class="">홈페이지상.</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-80b7-a625-fbc1446c9c37" class="">줄기세포 클리닉.Smart M Cell(자가골수 줄기세포).</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-80b5-a092-c8121b6dc7e4" class="">카티스템 확인했습니다.</blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-802a-a7d7-ea7ca4230e21"/></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-802f-9235-ffccc0d932cf" class="">실제 병원 내에서는.</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-80ea-b515-c3c4e628cd97" class="">어느 정도 비중과 방향으로 운영되고 있는지 궁금합니다.</blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-807b-8905-e674ffee9ba2"/></div><div style="display:contents" dir="auto"><p id="36760659-f941-80f8-9ffc-ea202a712075" class="">확인 포인트.</p></div><div style="display:contents" dir="ltr"><table id="36760659-f941-8089-a5dd-d3f8b74f4ed7" class="simple-table"><thead class="simple-table-header"><div style="display:contents" dir="ltr"><tr id="36760659-f941-80dd-9b7c-c1331816cef9"><th id="lUAi" class="simple-table-header-color simple-table-header" style="width:157.00000762939453px">항목</th><th id="aKQH" class="simple-table-header-color simple-table-header">확인</th></tr></div></thead><tbody><div style="display:contents" dir="ltr"><tr id="36760659-f941-80e7-91e2-de8636e596b2"><td id="lUAi" class="" style="width:157.00000762939453px">적응증</td><td id="aKQH" class="">□</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-809f-8a7b-d79f5b4fc215"><td id="lUAi" class="" style="width:157.00000762939453px">환자군</td><td id="aKQH" class="">□</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-8088-a6e3-fe16946cc7ad"><td id="lUAi" class="" style="width:157.00000762939453px">시술빈도</td><td id="aKQH" class="">□</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-8089-b180-ea8f14275f29"><td id="lUAi" class="" style="width:157.00000762939453px">매출비중</td><td id="aKQH" class="">□</td></tr></div><div style="display:contents" dir="ltr"><tr id="36760659-f941-80d7-b31d-d59852d7200c"><td id="lUAi" class="" style="width:157.00000762939453px">전략축 여부</td><td id="aKQH" class="">□</td></tr></div></tbody></table></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8053-be45-dc954311de7b"/></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80a6-a1b6-c4746a45f023"/></div><div style="display:contents" dir="auto"><h3 id="36760659-f941-8001-90be-d61cef542aea" class="">Q4. 첨생 검토 기대효과</h3></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80cc-8828-d42e0bc5dee1"/></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-8006-bf69-c715faefa709" class="">이번 검토를 통해ㅠ기대하시는 방향이.</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-802c-a0d7-df3a46d0acd9" class="">치료확장인지 연구인지.</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-80f7-a479-e7e21d6f9bf1" class="">브랜드인지 신규사업인지.</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-8052-9129-e93bfcaf7b54" class="">궁금합니다.</blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-802a-b1ac-e69f5918c922"/></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80de-b80c-e17a992e24be"/></div><div style="display:contents" dir="auto"><h3 id="36760659-f941-80a1-a0bd-ee3c777c7846" class="">Q5. Decision Maker 확인</h3></div><div style="display:contents" dir="auto"><p id="36760659-f941-8026-9cdf-e39d2aa0fba1" class="">중요.</p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80c3-a82c-c266d3bb40f8"/></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-8038-9395-d4f33e15ff25" class="">향후 검토시. 최종 의사결정 구조는 어떤 방식인지 궁금합니다.</blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8083-834a-f626bb84472b"/></div><div style="display:contents" dir="auto"><p id="36760659-f941-8081-b283-ea86ef27ecae" class="">확인.</p></div><div style="display:contents" dir="auto"><ul id="36760659-f941-80ac-8564-fdccd6e36738" class="bulleted-list"><li style="list-style-type:disc">박상만 부장</li></ul></div><div style="display:contents" dir="auto"><ul id="36760659-f941-80ec-9c27-fc7319114b2d" class="bulleted-list"><li style="list-style-type:disc">최준하 대표원장</li></ul></div><div style="display:contents" dir="auto"><ul id="36760659-f941-80a0-bf69-d12844ba7825" class="bulleted-list"><li style="list-style-type:disc">공동</li></ul></div><div style="display:contents" dir="auto"><ul id="36760659-f941-8096-bd72-f6a84cf9f389" class="bulleted-list"><li style="list-style-type:disc">별도 경영진</li></ul></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80fc-a1f3-fe6d4b01e3b3"/></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80b8-888f-f9105fd6cbe1"/></div><div style="display:contents" dir="auto"><h1 id="36760659-f941-80ae-965f-c0601c420638" class="">15. 윤지현 대표님 역제안 카드</h1></div><div style="display:contents" dir="auto"><h3 id="36760659-f941-800b-be25-c6e8f48c5cb9" class="">(대화 흐름 좋을 때만 사용)</h3></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80c6-82cb-c493db800ee6"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-80db-9301-d3a659c62e12" class="">역제안 ①</h2></div><div style="display:contents" dir="auto"><h3 id="36760659-f941-8031-b184-d949e0a76d04" class="">Future Growth Frame</h3></div><div style="display:contents" dir="auto"><p id="36760659-f941-8013-b09a-e3e80f11bfb1" class="">추천.</p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80d8-8f73-e53b8f45d947"/></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-807e-9aeb-c5b2c5260cd6" class="">현재 210정형외과는 이미.</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-8068-ad52-e4de173e41bf" class="">상당히 강한 병원으로 보였습니다.</blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8068-af1d-c5fa3b589224"/></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-8005-8312-feb1c7411471" class="">그래서.<strong>“문제 해결” </strong>보다는.</blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80b9-8a8c-e5532921cf51"/></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-8074-9229-e0bbb156d1d7" class=""><strong>“향후 어떤 성장축을 고민하시는가” </strong>관점에서.</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-80f0-808e-d0a8b825f09d" class="">접근하는 게 더 맞겠다고 생각했습니다.</blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80ac-b02b-e0a00fc6bbc0"/></div><div style="display:contents" dir="auto"><hr id="36760659-f941-808f-a897-d3e1841c26b1"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-80b1-b432-c420ca20dfd7" class="">역제안 ②</h2></div><div style="display:contents" dir="auto"><h3 id="36760659-f941-80a2-a93f-f8d96302ba7d" class="">Existing Asset Structure Frame</h3></div><div style="display:contents" dir="auto"><hr id="36760659-f941-805e-9ea7-e84bb89b508f"/></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-80f8-8c68-cd03abdf68b1" class="">현재도.</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-8046-ae26-c72a52be5f89" class="">줄기세포.PRP.리제네텐.</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-80ca-bf8e-d5dfe9e9efe0" class="">재생요소들이 존재하는 것으로 확인했습니다.</blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8052-a103-ec0e4338ea91"/></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-8051-8261-cf51acda7934" class="">향후.이것을.<strong>개별치료 수준으로 둘지.</strong></blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80ea-9cd4-d03195cfe8ce"/></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-8086-9b13-ce6e3140cfec" class="">아니면. <strong>하나의 전략축으로 구조화할지.</strong></blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-802a-973d-c8241dfda8c0"/></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-802a-a587-d693e9478dfa" class="">고민하시는 단계라면.</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-8073-a18a-ccc73d7014d3" class="">검토 접점이 생길 수 있을 것 같습니다.</blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8094-a83b-f8a6b7d2122a"/></div><div style="display:contents" dir="auto"><hr id="36760659-f941-8074-8763-fcbcee5d12a4"/></div><div style="display:contents" dir="auto"><h2 id="36760659-f941-80a1-a525-f5368877043a" class="">역제안 ③</h2></div><div style="display:contents" dir="auto"><h3 id="36760659-f941-807a-bf71-d7b3bdb6881d" class="">Research / Authority Frame</h3></div><div style="display:contents" dir="auto"><p id="36760659-f941-806f-aba2-c24b11b0d5a0" class="">(상황 좋을 때)</p></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80a3-ae5b-d45c443bd7ca"/></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-8099-9386-d044d3152e83" class="">210정형외과는 이미.</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-80c4-89b1-d4ef00e765c9" class="">콘텐츠 Authority(영향력)는 상당히 강한 병원으로 느껴졌습니다.</blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-80d7-81a4-dc5c7133058b"/></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-8073-8643-d6e8646adbe9" class="">향후.</blockquote></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-801f-9b6e-e1c33be15eb6" class=""><strong>연구 / 학술 / 제도권 Capability</strong></blockquote></div><div style="display:contents" dir="auto"><p id="36760659-f941-803b-864e-d756ecf19820" class="">까지 고민하시는 시점이라면.</p></div><div style="display:contents" dir="auto"><blockquote id="36760659-f941-80f4-a94e-da3d99ada846" class="">또 다른 의미가 있을 수도 있다고 생각했습니다</blockquote></div><div style="display:contents" dir="auto"><hr id="36760659-f941-802d-a8cc-ff17a2c2797a"/></div></div></article><span class="sans" style="font-size:14px;padding-top:2em"></span></body></html>
